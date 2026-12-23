@@ -1,0 +1,161 @@
+{
+ "app": "aw-claims",
+ "date": "2026-05-21",
+ "generated": "2026-12-22T11:11:00+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 4,
+  "races": 3,
+  "meetings": 1,
+  "winners": 1,
+  "settled": 4,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 2,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 918687,
+   "time": "16:23",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Free Tips On attheraces.com Amateur Jockeys' Handicap",
+   "distance": "1m 3f 23y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Wrist Art",
+     "trainer": "James Owen",
+     "jockey": "Miss Ruby Criscuolo",
+     "claim": 7,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 9,
+     "form": "770863",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    },
+    {
+     "horse": "It's Only Fun",
+     "trainer": "Sara Ender",
+     "jockey": "Mr Aiden Blakemore",
+     "claim": 3,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 6,
+     "form": "6-06644",
+     "days": 5,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 918080,
+   "time": "17:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Free Bets On attheraces.com Maiden Stakes (GBB Race)",
+   "distance": "1m 13y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Mehmas Champion",
+     "trainer": "D O'Meara",
+     "jockey": "C Horgan",
+     "claim": 5,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 2,
+     "form": "234-6",
+     "days": 14,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 918083,
+   "time": "19:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Free Race Replays On attheraces.com Handicap (Div 2)",
+   "distance": "7f 14y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Megaphone",
+     "trainer": "S Dixon",
+     "jockey": "Mikkel Mortensen",
+     "claim": 5,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 3,
+     "form": "0-99340",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-05-07",
+      "days": 14,
+      "meeting": "Southwell",
+      "time": "18:30",
+      "distance": "7f 14y",
+      "race": "Follow AtTheRaces On Instagram Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "12/1",
+      "pos": 11,
+      "runners": 11,
+      "result": "11th",
+      "comment": "Held up in rear, ridden over 2f out, never involved"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 4,
+  "wins": 1,
+  "pending": 0,
+  "staked": 4.0,
+  "returned": 21.0,
+  "pnl": 17.0,
+  "roi": 425.0
+ }
+}

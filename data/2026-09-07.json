@@ -1,0 +1,81 @@
+{
+ "app": "aw-claims",
+ "date": "2026-09-07",
+ "generated": "2026-12-22T11:11:08+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 1,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 937064,
+   "time": "18:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Cavani Signature Style Handicap",
+   "distance": "1m 1f 104y",
+   "class": "6",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Cobalt Comet",
+     "trainer": "J Mackie",
+     "jockey": "Finlay Bassett",
+     "claim": 7,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 8,
+     "form": "335177",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-08-29",
+      "days": 9,
+      "meeting": "Beverley",
+      "time": "15:45",
+      "distance": "1m 100y",
+      "race": "Celebrate National Racehorse Week 2026 Handicap",
+      "class": "5",
+      "going": "Soft (Heavy in places)",
+      "odds": "15/2",
+      "pos": 7,
+      "runners": 10,
+      "result": "7th",
+      "comment": "Raced towards rear, shaken up over 3f out, plugged on same pace over 2f out, minor headway to pass beaten rivals inside final furlong"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 1,
+  "wins": 0,
+  "pending": 0,
+  "staked": 1.0,
+  "returned": 0.0,
+  "pnl": -1.0,
+  "roi": -100.0
+ }
+}

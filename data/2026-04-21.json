@@ -1,0 +1,98 @@
+{
+ "app": "aw-claims",
+ "date": "2026-04-21",
+ "generated": "2026-12-22T11:10:58+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 2,
+  "races": 2,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 2,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 913074,
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Get Raceday Ready Handicap",
+   "distance": "5f 21y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Diomed Spirit",
+     "trainer": "S C Williams",
+     "jockey": "Olivia Haines",
+     "claim": 7,
+     "odds": "14/1",
+     "dec": 15.0,
+     "cloth": 3,
+     "form": "15-3556",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 913075,
+   "time": "17:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Advance Price Midweek Racing For 10 Handicap",
+   "distance": "1m 4f 51y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Late Claim",
+     "trainer": "J Mackie",
+     "jockey": "Finlay Bassett",
+     "claim": 7,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 8,
+     "form": "722608",
+     "days": 11,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 2,
+  "wins": 0,
+  "pending": 0,
+  "staked": 2.0,
+  "returned": 0.0,
+  "pnl": -2.0,
+  "roi": -100.0
+ }
+}

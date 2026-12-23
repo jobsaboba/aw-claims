@@ -1,0 +1,282 @@
+{
+ "app": "aw-claims",
+ "date": "2026-08-15",
+ "generated": "2026-12-22T11:11:05+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 7,
+  "races": 6,
+  "meetings": 2,
+  "winners": 0,
+  "settled": 7,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "5": 4,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 933431,
+   "time": "12:50",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Irish EBF Auction Series Fillies Maiden",
+   "distance": "6f",
+   "class": "",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Rathbran Lady",
+     "trainer": "M Mulvany",
+     "jockey": "Wesley Joyce",
+     "claim": 3,
+     "odds": "200/1",
+     "dec": 201.0,
+     "cloth": 13,
+     "form": "0",
+     "days": 6,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": null
+    },
+    {
+     "horse": "Outside Sun",
+     "trainer": "K Smith",
+     "jockey": "Rory Mulligan",
+     "claim": 5,
+     "odds": "250/1",
+     "dec": 251.0,
+     "cloth": 12,
+     "form": "0",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 11,
+     "result": "11th",
+     "last_run": {
+      "date": "2026-08-05",
+      "days": 10,
+      "meeting": "Sligo",
+      "time": "17:30",
+      "distance": "6f",
+      "race": "Irish EBF Auction Series Maiden",
+      "class": "",
+      "going": "Yielding (Yielding to Soft in places)",
+      "odds": "20/1",
+      "pos": 10,
+      "runners": 11,
+      "result": "10th",
+      "comment": "Slowly into stride, towards rear, moderate 8th halfway, some progress before straight, soon no impression"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 933432,
+   "time": "13:25",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "BAR 1 Betting 'Download Our App' Mourne Handicap",
+   "distance": "6f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Cuban Grey",
+     "trainer": "P J McKenna",
+     "jockey": "Rory Mulligan",
+     "claim": 5,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 8,
+     "form": "517943",
+     "days": 6,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 933434,
+   "time": "14:30",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Irish Stallion Farms EBF Maiden",
+   "distance": "1m",
+   "class": "",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "King Paddy",
+     "trainer": "P W Flynn",
+     "jockey": "Jack Kearney",
+     "claim": 3,
+     "odds": "150/1",
+     "dec": 151.0,
+     "cloth": 6,
+     "form": "0",
+     "days": 6,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 12,
+     "result": "12th",
+     "last_run": {
+      "date": "2026-08-09",
+      "days": 6,
+      "meeting": "Curragh",
+      "time": "12:15",
+      "distance": "6f",
+      "race": "Follow Us On Instagram At GuidenstownStud Irish European Breeders Fund Maiden",
+      "class": "",
+      "going": "Good to Firm (Good in places)",
+      "odds": "200/1",
+      "pos": 17,
+      "runners": 19,
+      "result": "17th",
+      "comment": "Always towards rear, never a factor, no extra under 2f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 933437,
+   "time": "16:10",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Friday Night Lights Return Weekly From 18th September Handicap (0-60)",
+   "distance": "1m 2f 150y",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Storm Eric",
+     "trainer": "Jamie Flynn",
+     "jockey": "Adam Grant",
+     "claim": 7,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 5,
+     "form": "324232",
+     "days": 8,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 933220,
+   "time": "16:13",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Download The At The Races App Handicap",
+   "distance": "1m 5f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Maywedance",
+     "trainer": "J G M O'Shea",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 6,
+     "form": "071335",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-08-12",
+      "days": 3,
+      "meeting": "Kempton",
+      "time": "20:00",
+      "distance": "1m 3f 219y",
+      "race": "Try Unibet's New Improved Acca Boosts Handicap",
+      "class": "5",
+      "going": "Standard / Slow",
+      "odds": "20/1",
+      "pos": 5,
+      "runners": 10,
+      "result": "5th",
+      "comment": "Slowly away, held up in rear, effort over 1f out, kept on inside final furlong, almost took fourth close home"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 933224,
+   "time": "18:16",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Free Bets On attheraces.com Handicap",
+   "distance": "1m 2f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Wrist Art",
+     "trainer": "James Owen",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 6,
+     "form": "U34524",
+     "days": 4,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 7,
+  "wins": 0,
+  "pending": 0,
+  "staked": 7.0,
+  "returned": 0.0,
+  "pnl": -7.0,
+  "roi": -100.0
+ }
+}

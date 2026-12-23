@@ -1,0 +1,309 @@
+{
+ "app": "aw-claims",
+ "date": "2026-02-12",
+ "generated": "2026-12-22T11:10:48+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 7,
+  "races": 6,
+  "meetings": 2,
+  "winners": 0,
+  "settled": 7,
+  "doubtful": 0,
+  "by_claim": {
+   "5": 5,
+   "7": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 902522,
+   "time": "13:58",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Novice Stakes (GBBPlus Race)",
+   "distance": "1m 2f",
+   "class": "3",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 4,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Nuptown Girl",
+     "trainer": "Ian Williams",
+     "jockey": "Ryan Kavanagh",
+     "claim": 5,
+     "odds": "22/1",
+     "dec": 23.0,
+     "cloth": 5,
+     "form": "3655-26",
+     "days": 8,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 902524,
+   "time": "15:08",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite Are Upping The Betting Game Handicap",
+   "distance": "5f 6y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Flicka's Girl",
+     "trainer": "M J Attwater",
+     "jockey": "Ryan Kavanagh",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 2,
+     "form": "680-414",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-02-02",
+      "days": 10,
+      "meeting": "Wolverhampton",
+      "time": "18:00",
+      "distance": "5f 21y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "13/2",
+      "pos": 4,
+      "runners": 9,
+      "result": "4th",
+      "comment": "Held up in midfield, pushed along over 3f out, headway approaching final furlong, kept on and went fourth near finish, never nearer"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 902526,
+   "time": "16:15",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "BetMGM Supports Safer Gambling Handicap",
+   "distance": "1m 1y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Lexington Jet",
+     "trainer": "D Loughnane",
+     "jockey": "C J Whiteley",
+     "claim": 7,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 6,
+     "form": "0363-11",
+     "days": 14,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": null
+    },
+    {
+     "horse": "Tribal Wisdom",
+     "trainer": "Ian Williams",
+     "jockey": "Ryan Kavanagh",
+     "claim": 5,
+     "odds": "15/2",
+     "dec": 8.5,
+     "cloth": 4,
+     "form": "143-345",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-01-30",
+      "days": 13,
+      "meeting": "Wolverhampton",
+      "time": "19:30",
+      "distance": "1m 142y",
+      "race": "Always Gamble Responsibly At BetMGM Handicap",
+      "class": "4",
+      "going": "Standard",
+      "odds": "12/1",
+      "pos": 5,
+      "runners": 9,
+      "result": "5th",
+      "comment": "Wore hood to start, towards rear,"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 902527,
+   "time": "16:50",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Win 250,000 With BetMGM's Golden Goals Classified Stakes",
+   "distance": "7f 1y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Huntly Lodge",
+     "trainer": "Mrs A J Perrett",
+     "jockey": "Jack Dace",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 5,
+     "form": "9000-47",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-01-29",
+      "days": 14,
+      "meeting": "Lingfield",
+      "time": "14:50",
+      "distance": "7f 1y",
+      "race": "Read Meg Nicholls' Blog At betmgm.co.uk Classified Stakes",
+      "class": "6",
+      "going": "Standard",
+      "odds": "16/1",
+      "pos": 7,
+      "runners": 9,
+      "result": "7th",
+      "comment": "Led, pushed along 2f out, ridden when headed over 1f out, hampered rival when weakening 1f out, soon faded"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 902508,
+   "time": "16:55",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "Valentines 'Hands And Heels' Apprentice Handicap",
+   "distance": "1m",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Quick Away",
+     "trainer": "K Frost",
+     "jockey": "Phoebe Edwards",
+     "claim": 5,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 5,
+     "form": "1060-00",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-01-30",
+      "days": 13,
+      "meeting": "Wolverhampton",
+      "time": "17:30",
+      "distance": "1m 142y",
+      "race": "BetMGM Supports Safer Gambling Classified Stakes (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "10/1",
+      "pos": 10,
+      "runners": 10,
+      "result": "10th",
+      "comment": "Soon in touch with leaders, soon raced in second, lost position soon after halfway, weakened quickly 1f out, detached inside final 110yds"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 902511,
+   "time": "18:30",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "Hearts And Hooves Handicap (GBBPlus Race)",
+   "distance": "1m 6f",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Vice President",
+     "trainer": "R Hughes",
+     "jockey": "Oliver Hoodless",
+     "claim": 7,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 4,
+     "form": "477-366",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "PU",
+     "last_run": {
+      "date": "2026-01-31",
+      "days": 12,
+      "meeting": "Lingfield",
+      "time": "15:20",
+      "distance": "1m 7f 169y",
+      "race": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "7/1",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Steadied towards rear, pushed along well over 1f out, kept on but never threatened"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 7,
+  "wins": 0,
+  "pending": 0,
+  "staked": 7.0,
+  "returned": 0.0,
+  "pnl": -7.0,
+  "roi": -100.0
+ }
+}

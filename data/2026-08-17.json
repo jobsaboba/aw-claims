@@ -1,0 +1,33 @@
+{
+ "app": "aw-claims",
+ "date": "2026-08-17",
+ "generated": "2026-12-22T11:11:06+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 0,
+  "races": 0,
+  "meetings": 0,
+  "winners": 0,
+  "settled": 0,
+  "doubtful": 0,
+  "by_claim": {}
+ },
+ "races": [],
+ "ledger": {
+  "settled": 0,
+  "wins": 0,
+  "pending": 0,
+  "staked": 0.0,
+  "returned": 0.0,
+  "pnl": 0.0,
+  "roi": 0.0
+ }
+}

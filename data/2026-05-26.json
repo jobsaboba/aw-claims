@@ -1,0 +1,189 @@
+{
+ "app": "aw-claims",
+ "date": "2026-05-26",
+ "generated": "2026-12-22T11:11:00+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 4,
+  "races": 4,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 4,
+  "doubtful": 0,
+  "by_claim": {
+   "5": 3,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 919016,
+   "time": "16:07",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Irishinjuredjockeys.com Optional Claiming Race",
+   "distance": "1m",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Battle Borne",
+     "trainer": "P J McKenna",
+     "jockey": "Patrick McGettigan",
+     "claim": 5,
+     "odds": "14/1",
+     "dec": 15.0,
+     "cloth": 6,
+     "form": "210000",
+     "days": 11,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 919018,
+   "time": "17:17",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Moffett - The Competitive Edge Maiden",
+   "distance": "5f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Auguste Gusteau",
+     "trainer": "M A Cahill",
+     "jockey": "Alan Persse",
+     "claim": 5,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 4,
+     "form": "67",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-05-16",
+      "days": 10,
+      "meeting": "Navan",
+      "time": "13:55",
+      "distance": "5f",
+      "race": "Cusack Hotel Group Family Day July 11th Maiden",
+      "class": "",
+      "going": "Yielding",
+      "odds": "50/1",
+      "pos": 7,
+      "runners": 13,
+      "result": "7th",
+      "comment": "Badly hampered by loose horse at start, soon detached towards rear and never a factor, pushed along 2f out, no extra"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 919019,
+   "time": "17:48",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Put The Fun In Fundraising At Dundalk Handicap",
+   "distance": "5f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Harry's Hill",
+     "trainer": "M Hassett",
+     "jockey": "Paddy Harnett",
+     "claim": 5,
+     "odds": "28/1",
+     "dec": 29.0,
+     "cloth": 5,
+     "form": "60709-6",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 919020,
+   "time": "18:18",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Sunday 12th July Ladies Day At Dundalk Stadium Maiden",
+   "distance": "1m 4f",
+   "class": "",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Nosmokewithoutfire",
+     "trainer": "T G McCourt",
+     "jockey": "Sadhbh Tormey",
+     "claim": 7,
+     "odds": "250/1",
+     "dec": 251.0,
+     "cloth": 4,
+     "form": "0-7",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": {
+      "date": "2026-05-16",
+      "days": 10,
+      "meeting": "Navan",
+      "time": "16:15",
+      "distance": "1m 2f 40y",
+      "race": "Book Your Summer BBQ On June 7th Maiden",
+      "class": "",
+      "going": "Yielding",
+      "odds": "250/1",
+      "pos": 7,
+      "runners": 8,
+      "result": "7th",
+      "comment": "Always behind, never a factor, pushed along in 6th over 2f out, soon ridden and no extra"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 4,
+  "wins": 0,
+  "pending": 0,
+  "staked": 4.0,
+  "returned": 0.0,
+  "pnl": -4.0,
+  "roi": -100.0
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "app": "aw-claims",
+ "date": "2026-12-14",
+ "generated": "2026-12-23T05:31:23+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": false,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 5,
+  "races": 5,
+  "meetings": 2,
+  "winners": 2,
+  "settled": 5,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 3,
+   "7": 1
+  }
+ },
+ "ledger": {
+  "settled": 5,
+  "wins": 2,
+  "pending": 0,
+  "staked": 5.0,
+  "returned": 23.5,
+  "pnl": 18.5,
+  "roi": 370.0
+ },
+ "races": [
+  {
+   "race_id": 953245,
+   "time": "14:42",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "AWC Season 14 Handicap (Div 1)",
+   "distance": "1m 1y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Blue Hill",
+     "trainer": "Adam Kirby",
+     "jockey": "Shay Farmer",
+     "claim": 5,
+     "odds": "11/2",
+     "dec": 6.5,
+     "cloth": 6,
+     "form": "573435",
+     "days": 2,
+     "runs_window": 2,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": {
+      "date": "2026-12-12",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "16:00",
+      "distance": "1m 1f 104y",
+      "race": "Midnite It's Actually Pretty Good Handicap (Div 2)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 5,
+      "runners": 7,
+      "result": "5th",
+      "comment": "Held up towards rear, some headway when briefly checked well inside final furlong, ran on towards finish"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 953990,
+   "time": "16:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+   "distance": "7f 36y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Moostar",
+     "trainer": "James Owen",
+     "jockey": "Oliver Hoodless",
+     "claim": 7,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 5,
+     "form": "917245",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 13,
+      "meeting": "Kempton",
+      "time": "17:30",
+      "distance": "1m",
+      "race": "Unibet's New VAR Goal Guarantee Fillies' Handicap",
+      "class": "4",
+      "going": "Standard / Slow",
+      "odds": "18/1",
+      "pos": 5,
+      "runners": 6,
+      "result": "5th",
+      "comment": "Wore red hood to post, mid-division, pushed along under 3f out, not much room well over 1f out, soon held"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 953225,
+   "time": "17:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "All Weather Championships EBF Restricted Maiden Stakes (GBB Race) (Div 2)",
+   "distance": "7f 36y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Rock Show",
+     "trainer": "J G Portman",
+     "jockey": "Olivia Tubb",
+     "claim": 5,
+     "odds": "40/1",
+     "dec": 41.0,
+     "cloth": 5,
+     "form": "93",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-11-30",
+      "days": 14,
+      "meeting": "Kempton",
+      "time": "15:42",
+      "distance": "1m",
+      "race": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 2)",
+      "class": "3",
+      "going": "Standard / Slow",
+      "odds": "22/1",
+      "pos": 3,
+      "runners": 7,
+      "result": "3rd",
+      "comment": "Prominent, pushed along over 2f out, lost position well over 1f out and one pace"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 953228,
+   "time": "19:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f 21y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Let's Go Hugo",
+     "trainer": "Ollie Pears",
+     "jockey": "Tom Kiely-Marshall",
+     "claim": 3,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 3,
+     "form": "112128",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 12,
+      "meeting": "Southwell",
+      "time": "13:25",
+      "distance": "4f 214y",
+      "race": "Midnite Ain't Your Grandad's Bookie Apprentice Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "20/1",
+      "pos": 8,
+      "runners": 8,
+      "result": "8th",
+      "comment": "Always in rear"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 953231,
+   "time": "20:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "2m 120y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Fram Castle",
+     "trainer": "M Wigham",
+     "jockey": "Alexandra Egan",
+     "claim": 5,
+     "odds": "7/1",
+     "dec": 8.0,
+     "cloth": 6,
+     "form": "V24128",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-12-02",
+      "days": 12,
+      "meeting": "Southwell",
+      "time": "13:55",
+      "distance": "1m 6f 21y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "11/2",
+      "pos": 8,
+      "runners": 9,
+      "result": "8th",
+      "comment": "Rear mid-division on outer, moved into fourth by halfway, pushed along well over 3f out, gradually weakened over 2f out"
+     }
+    }
+   ]
+  }
+ ]
+}

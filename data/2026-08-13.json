@@ -1,0 +1,81 @@
+{
+ "app": "aw-claims",
+ "date": "2026-08-13",
+ "generated": "2026-12-22T11:11:05+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 1,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 933394,
+   "time": "17:58",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Sky Sports Racing Sky 415 Classified Stakes",
+   "distance": "6f 1y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Pure Passion",
+     "trainer": "S C Williams",
+     "jockey": "C R Lyons",
+     "claim": 7,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 1,
+     "form": "4301",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": {
+      "date": "2026-08-05",
+      "days": 8,
+      "meeting": "Yarmouth",
+      "time": "19:10",
+      "distance": "5f 42y",
+      "race": "Bet Central Classified Stakes",
+      "class": "6",
+      "going": "Good to Firm",
+      "odds": "7/2",
+      "pos": 1,
+      "runners": 6,
+      "result": "1st",
+      "comment": "Prominent, ridden to press leader over 1f out, led final furlong, ran on"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 1,
+  "wins": 0,
+  "pending": 0,
+  "staked": 1.0,
+  "returned": 0.0,
+  "pnl": -1.0,
+  "roi": -100.0
+ }
+}

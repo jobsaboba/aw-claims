@@ -1,0 +1,248 @@
+{
+ "app": "aw-claims",
+ "date": "2026-11-06",
+ "generated": "2026-12-22T11:11:16+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 5,
+  "races": 4,
+  "meetings": 2,
+  "winners": 1,
+  "settled": 5,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 2,
+   "7": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 947299,
+   "time": "17:30",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Duran",
+     "trainer": "N Tinkler",
+     "jockey": "Alex Jary",
+     "claim": 3,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 1,
+     "form": "007845",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": {
+      "date": "2026-10-28",
+      "days": 9,
+      "meeting": "Nottingham",
+      "time": "13:16",
+      "distance": "5f 8y",
+      "race": "Halloween Spooktacular Fireworks 31st Oct Handicap",
+      "class": "5",
+      "going": "Soft (Heavy in places)",
+      "odds": "9/4",
+      "pos": 5,
+      "runners": 9,
+      "result": "5th",
+      "comment": "Raced stands side, mid-division, pushed along 2f out, plugged on, never threatened"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 947469,
+   "time": "18:15",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "BAR 1 Betting 'Acca Boost' Apprentice Handicap",
+   "distance": "1m 4f",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Storm Eric",
+     "trainer": "Jamie Flynn",
+     "jockey": "Adam Grant",
+     "claim": 7,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 7,
+     "form": "282310",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-10-30",
+      "days": 7,
+      "meeting": "Dundalk",
+      "time": "20:00",
+      "distance": "1m",
+      "race": "Irishinjuredjockeys.com Handicap (0-60)",
+      "class": "",
+      "going": "Standard",
+      "odds": "11/2",
+      "pos": 10,
+      "runners": 14,
+      "result": "10th",
+      "comment": "Tracked leaders, pushed along entering straight, soon ridden and no impression from over 2f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 947301,
+   "time": "18:30",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap (Div 1)",
+   "distance": "6f",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Tactical Blitz",
+     "trainer": "L Bailey",
+     "jockey": "C J Whiteley",
+     "claim": 5,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 1,
+     "form": "887861",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-10-30",
+      "days": 7,
+      "meeting": "Newcastle",
+      "time": "17:45",
+      "distance": "6f",
+      "race": "Midnite Built Different Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "9/1",
+      "pos": 1,
+      "runners": 9,
+      "result": "1st",
+      "comment": "Tracked leaders, pushed along 2f out, soon squeezed through between rivals, ridden 1f out, ran on to lead closing stages"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 947302,
+   "time": "19:00",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap (Div 2)",
+   "distance": "6f",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Sugar Baby",
+     "trainer": "P D Niven",
+     "jockey": "Jake Dickson",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 1,
+     "form": "075091",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-10-30",
+      "days": 7,
+      "meeting": "Newcastle",
+      "time": "19:15",
+      "distance": "6f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "22/1",
+      "pos": 1,
+      "runners": 11,
+      "result": "1st",
+      "comment": "Made all, pushed along 2f out and forged on, ridden inside final furlong and challenged final 110yds, won on nod final strides"
+     }
+    },
+    {
+     "horse": "Marianne Mozart",
+     "trainer": "I Mohammed & J Santos",
+     "jockey": "K S McHugh",
+     "claim": 7,
+     "odds": "14/1",
+     "dec": 15.0,
+     "cloth": 2,
+     "form": "550951",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 11,
+     "result": "11th",
+     "last_run": {
+      "date": "2026-10-28",
+      "days": 9,
+      "meeting": "Kempton",
+      "time": "16:15",
+      "distance": "6f",
+      "race": "Bet 20 Pound Get 20 Pound With Unibet Apprentice Handicap",
+      "class": "6",
+      "going": "Standard / Slow",
+      "odds": "9/2",
+      "pos": 1,
+      "runners": 11,
+      "result": "1st",
+      "comment": "Prominent, raced keenly, chased leader 2f out, ran on well on far side and led inside final furlong, just held on when pressed towards finish"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 5,
+  "wins": 1,
+  "pending": 0,
+  "staked": 5.0,
+  "returned": 9.0,
+  "pnl": 4.0,
+  "roi": 80.0
+ }
+}

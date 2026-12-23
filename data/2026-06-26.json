@@ -1,0 +1,221 @@
+{
+ "app": "aw-claims",
+ "date": "2026-06-26",
+ "generated": "2026-12-22T11:11:02+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 6,
+  "races": 3,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 6,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 3,
+   "5": 1,
+   "7": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 924418,
+   "time": "16:10",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "JenningsBet In Newcastle Amateur Jockeys' Handicap",
+   "distance": "1m 2f 42y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Kitsune Power",
+     "trainer": "T D Easterby",
+     "jockey": "Mr Thomas Easterby",
+     "claim": 3,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 2,
+     "form": "6-33426",
+     "days": 8,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": null
+    },
+    {
+     "horse": "The Pug",
+     "trainer": "O Murphy",
+     "jockey": "Mr Josh Myers",
+     "claim": 7,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 12,
+     "form": "474903",
+     "days": 11,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "UR",
+     "last_run": null
+    },
+    {
+     "horse": "Inspiring Speeches",
+     "trainer": "Sara Ender",
+     "jockey": "Mr Aiden Blakemore",
+     "claim": 3,
+     "odds": "25/1",
+     "dec": 26.0,
+     "cloth": 10,
+     "form": "116-953",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-06-16",
+      "days": 10,
+      "meeting": "Beverley",
+      "time": "20:00",
+      "distance": "1m 1f 207y",
+      "race": "Napoleons Casino And Restaurant Hull Handicap",
+      "class": "6",
+      "going": "Good (Good to Soft in places)",
+      "odds": "10/3",
+      "pos": 3,
+      "runners": 10,
+      "result": "3rd",
+      "comment": "Tracked leaders, shaken up 2f out, went second final furlong, lost second near finish"
+     }
+    },
+    {
+     "horse": "Yurinov",
+     "trainer": "P A Kirby",
+     "jockey": "Mr Daniel Perrin",
+     "claim": 7,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 13,
+     "form": "47-5640",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 11,
+     "result": "11th",
+     "last_run": {
+      "date": "2026-06-18",
+      "days": 8,
+      "meeting": "Ripon",
+      "time": "12:40",
+      "distance": "1m 4f 10y",
+      "race": "Ripon Racecourse Ladies' Derby Handicap (Female Amateur Jockeys)",
+      "class": "6",
+      "going": "Good (Good to Firm in places)",
+      "odds": "80/1",
+      "pos": 10,
+      "runners": 12,
+      "result": "10th",
+      "comment": "Impeded start, rear of midfield, some headway on far side 2f out, denied clear run over 1f out, soon weakened"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 925054,
+   "time": "17:18",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "JenningsBet In Pelton Handicap",
+   "distance": "1m 5y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard to slow",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Asian Journey",
+     "trainer": "S England",
+     "jockey": "Rhys Elliott",
+     "claim": 5,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 13,
+     "form": "354512",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-06-16",
+      "days": 10,
+      "meeting": "Wolverhampton",
+      "time": "19:54",
+      "distance": "1m 1f 104y",
+      "race": "Cavani Modern Gentleman Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "9/2",
+      "pos": 2,
+      "runners": 11,
+      "result": "2nd",
+      "comment": "Took keen hold, held up in midfield, ridden over 2f out, some headway entering final furlong, kept on and went second towards finish, not reach winner"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 925057,
+   "time": "19:03",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "JenningsBet Over 200 Shops Handicap",
+   "distance": "5f",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Azuinthejungle",
+     "trainer": "N Tinkler",
+     "jockey": "Alex Jary",
+     "claim": 3,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 10,
+     "form": "40-7047",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 6,
+  "wins": 0,
+  "pending": 0,
+  "staked": 6.0,
+  "returned": 0.0,
+  "pnl": -6.0,
+  "roi": -100.0
+ }
+}

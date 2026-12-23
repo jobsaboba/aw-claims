@@ -1,0 +1,360 @@
+{
+ "app": "aw-claims",
+ "date": "2026-03-02",
+ "generated": "2026-12-22T11:10:51+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 10,
+  "races": 8,
+  "meetings": 2,
+  "winners": 1,
+  "settled": 10,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "5": 4,
+   "7": 4
+  }
+ },
+ "races": [
+  {
+   "race_id": 905248,
+   "time": "15:07",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Sporting Times/Sri Lanka Awaits You Handicap",
+   "distance": "6f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Drafted",
+     "trainer": "Charlie Pike",
+     "jockey": "Lillie Dingle",
+     "claim": 7,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 12,
+     "form": "75214-3",
+     "days": 9,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905251,
+   "time": "16:37",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Sri Lanka Wonder Of Asia Handicap (GBBPlus Race)",
+   "distance": "1m 3f 219y",
+   "class": "3",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Son Of Man",
+     "trainer": "J R Boyle",
+     "jockey": "Connor Planas",
+     "claim": 3,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 9,
+     "form": "0342-33",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 906019,
+   "time": "16:50",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Create Your Bet Builders At Midnite Apprentice Handicap",
+   "distance": "2m 120y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Lion City",
+     "trainer": "C Ellam",
+     "jockey": "Alfie Redman",
+     "claim": 5,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 8,
+     "form": "5-006",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-02-17",
+      "days": 13,
+      "meeting": "Wolverhampton",
+      "time": "16:57",
+      "distance": "1m 5f 219y",
+      "race": "Midnite A Next Generation Betting App Handicap (Rider Restricted Race) (Div 2)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "40/1",
+      "pos": 6,
+      "runners": 8,
+      "result": "6th",
+      "comment": "Pushed along early, prominent, switched right after 2f, disputed lead after 3f, led narrowly over 9f out, ridden over 2f out, headed over 1f out, weakened inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 905252,
+   "time": "17:10",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Sporting Times Handicap (Div 1)",
+   "distance": "1m",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Prefer The Sister",
+     "trainer": "M Crawley",
+     "jockey": "Jack Callan",
+     "claim": 5,
+     "odds": "9/1",
+     "dec": 10.0,
+     "cloth": 3,
+     "form": "6337-07",
+     "days": 9,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905253,
+   "time": "17:25",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Daily Profit Boosts At betmgm.co.uk Restricted Maiden Stakes (GBB Race)",
+   "distance": "7f 36y",
+   "class": "4",
+   "age": "3YO to 5YO",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Nefyn Queen",
+     "trainer": "J Channon",
+     "jockey": "Rose Dawes",
+     "claim": 5,
+     "odds": "100/1",
+     "dec": 101.0,
+     "cloth": 6,
+     "form": "0",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-02-18",
+      "days": 12,
+      "meeting": "Kempton",
+      "time": "19:00",
+      "distance": "7f",
+      "race": "Set Your Limits With Unibet Restricted Novice Stakes (Rider Restricted Race) (GBB Race)",
+      "class": "4",
+      "going": "Standard / Slow",
+      "odds": "25/1",
+      "pos": 10,
+      "runners": 12,
+      "result": "10th",
+      "comment": "Slowly away, soon detached in rear, tailed off over 4f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 906018,
+   "time": "17:40",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Sporting Times Handicap (Div 2)",
+   "distance": "1m",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Charming Fellow",
+     "trainer": "Joe Ponting",
+     "jockey": "Charlie Tucker",
+     "claim": 7,
+     "odds": "100/1",
+     "dec": 101.0,
+     "cloth": 3,
+     "form": "67326-9",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-02-17",
+      "days": 13,
+      "meeting": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 1f 104y",
+      "race": "Make The Move To Midnite Handicap (Rider Restricted Race) (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "33/1",
+      "pos": 9,
+      "runners": 9,
+      "result": "9th",
+      "comment": "Prominent, edged left and impeded rivals after 1f, pushed along over 3f out, soon struggling, weakening when hung left and bumped rival over 1f out, tailed off final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 905255,
+   "time": "18:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Classified Stakes (Div 1)",
+   "distance": "6f 20y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Lion Ring",
+     "trainer": "Andrew Martin",
+     "jockey": "Ryan Kavanagh",
+     "claim": 5,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 7,
+     "form": "54-3715",
+     "days": 6,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": null
+    },
+    {
+     "horse": "Daley T",
+     "trainer": "A W Carroll",
+     "jockey": "Myla Coppins",
+     "claim": 7,
+     "odds": "15/2",
+     "dec": 8.5,
+     "cloth": 4,
+     "form": "6/8-2653",
+     "days": 11,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": null
+    },
+    {
+     "horse": "Poet",
+     "trainer": "S Dixon",
+     "jockey": "Laura Coughlan",
+     "claim": 3,
+     "odds": "125/1",
+     "dec": 126.0,
+     "cloth": 9,
+     "form": "00-9899",
+     "days": 13,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905258,
+   "time": "20:00",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Join The Midnite Movement Handicap",
+   "distance": "5f 21y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Sonic Si",
+     "trainer": "A W Carroll",
+     "jockey": "Matthew Slater",
+     "claim": 7,
+     "odds": "7/1",
+     "dec": 8.0,
+     "cloth": 8,
+     "form": "565/7-74",
+     "days": 14,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 10,
+  "wins": 1,
+  "pending": 0,
+  "staked": 10.0,
+  "returned": 7.5,
+  "pnl": -2.5,
+  "roi": -25.0
+ }
+}

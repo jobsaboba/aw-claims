@@ -1,0 +1,250 @@
+{
+ "app": "aw-claims",
+ "date": "2026-01-29",
+ "generated": "2026-12-22T11:10:46+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 6,
+  "races": 5,
+  "meetings": 2,
+  "winners": 1,
+  "settled": 6,
+  "doubtful": 0,
+  "by_claim": {
+   "5": 5,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 900453,
+   "time": "13:20",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite Are Upping The Betting Game Handicap",
+   "distance": "5f 6y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Level Up",
+     "trainer": "P D Evans",
+     "jockey": "Oliver Searle",
+     "claim": 5,
+     "odds": "7/1",
+     "dec": 8.0,
+     "cloth": 6,
+     "form": "5737-34",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 900446,
+   "time": "17:00",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "7th March Artful Dodger After Racing Handicap",
+   "distance": "5f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "It's Showtime",
+     "trainer": "C Allen",
+     "jockey": "Ryan Kavanagh",
+     "claim": 5,
+     "odds": "7/1",
+     "dec": 8.0,
+     "cloth": 7,
+     "form": "2725-08",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-01-21",
+      "days": 8,
+      "meeting": "Lingfield",
+      "time": "14:38",
+      "distance": "5f 6y",
+      "race": "Midnite, Building The Future Of Betting Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "17/2",
+      "pos": 8,
+      "runners": 8,
+      "result": "8th",
+      "comment": "Held up in touch, shaken up over 1f out, soon held, eased down final furlong"
+     }
+    },
+    {
+     "horse": "Second Collection",
+     "trainer": "A W Carroll",
+     "jockey": "Matthew Slater",
+     "claim": 7,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 11,
+     "form": "6740-43",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-01-19",
+      "days": 10,
+      "meeting": "Wolverhampton",
+      "time": "20:30",
+      "distance": "5f 21y",
+      "race": "Join The Midnite Movement Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "10/1",
+      "pos": 3,
+      "runners": 7,
+      "result": "3rd",
+      "comment": "Midfield, improved into third 2f out, soon pushed along, stayed on final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 900448,
+   "time": "18:00",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "Two Day Easter Festival Classified Stakes",
+   "distance": "6f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Up The Monk",
+     "trainer": "M Appleby",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 7,
+     "form": "667-539",
+     "days": 3,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 900449,
+   "time": "18:30",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "18th June Ladies Day Handicap",
+   "distance": "6f",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Intervention",
+     "trainer": "M Appleby",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 2,
+     "form": "07517-7",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 900451,
+   "time": "19:30",
+   "meeting": "Chelmsford City",
+   "country": "ENG",
+   "name": "99 Annual Pass Handicap",
+   "distance": "2m",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Shibuya Song",
+     "trainer": "James Owen",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 6,
+     "form": "47688/6",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-01-20",
+      "days": 9,
+      "meeting": "Southwell",
+      "time": "19:00",
+      "distance": "1m 6f 21y",
+      "race": "Midnite Aint Your Grandad's Bookie Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "20/1",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Held up in rear, always outpaced, tailed off from over 1f out"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 6,
+  "wins": 1,
+  "pending": 0,
+  "staked": 6.0,
+  "returned": 9.0,
+  "pnl": 3.0,
+  "roi": 50.0
+ }
+}

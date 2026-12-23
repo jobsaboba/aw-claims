@@ -1,0 +1,111 @@
+{
+ "app": "aw-claims",
+ "date": "2026-10-17",
+ "generated": "2026-12-22T11:11:13+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 2,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 2,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 944021,
+   "time": "16:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Saturday 24th October Gents Night Handicap (Div 1)",
+   "distance": "7f 15y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "King Of York",
+     "trainer": "S Dixon",
+     "jockey": "Christian Howarth",
+     "claim": 3,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 9,
+     "form": "650896",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-10-08",
+      "days": 9,
+      "meeting": "Southwell",
+      "time": "18:30",
+      "distance": "1m 13y",
+      "race": "Download The Raceday Ready App Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "80/1",
+      "pos": 6,
+      "runners": 12,
+      "result": "6th",
+      "comment": "Towards rear, plugged on, never involved"
+     }
+    },
+    {
+     "horse": "Beauzon",
+     "trainer": "Ian Williams",
+     "jockey": "Ryan Kavanagh",
+     "claim": 3,
+     "odds": "150/1",
+     "dec": 151.0,
+     "cloth": 5,
+     "form": "060000",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-10-03",
+      "days": 14,
+      "meeting": "Southwell",
+      "time": "18:30",
+      "distance": "6f 16y",
+      "race": "bettingsites.co.uk Every Bookie Compared Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "100/1",
+      "pos": 13,
+      "runners": 13,
+      "result": "13th",
+      "comment": "Went to post early wearing red hood, swerved left and raced awkwardly after start, towards rear when pulled up well over 1f out"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 2,
+  "wins": 0,
+  "pending": 0,
+  "staked": 2.0,
+  "returned": 0.0,
+  "pnl": -2.0,
+  "roi": -100.0
+ }
+}

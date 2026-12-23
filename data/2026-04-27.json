@@ -1,0 +1,224 @@
+{
+ "app": "aw-claims",
+ "date": "2026-04-27",
+ "generated": "2026-12-22T11:10:58+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 7,
+  "races": 4,
+  "meetings": 2,
+  "winners": 0,
+  "settled": 7,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 5,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 914081,
+   "time": "13:15",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Follow AtTheRaces On X Apprentice Handicap",
+   "distance": "1m 7f 169y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Chillhi",
+     "trainer": "B J Murphy",
+     "jockey": "Liam Wright",
+     "claim": 3,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 1,
+     "form": "231066",
+     "days": 6,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 914086,
+   "time": "15:45",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Follow attheraces On Instagram Handicap",
+   "distance": "7f 1y",
+   "class": "5",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Mighty Vega",
+     "trainer": "S Dixon",
+     "jockey": "Mikkel Mortensen",
+     "claim": 5,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 7,
+     "form": "552182",
+     "days": 13,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    },
+    {
+     "horse": "King Of Chaos",
+     "trainer": "Dylan Cunha",
+     "jockey": "Mason Paetel",
+     "claim": 5,
+     "odds": "25/1",
+     "dec": 26.0,
+     "cloth": 5,
+     "form": "421505",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 914074,
+   "time": "16:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Download The Raceday Ready App Amateur Jockeys' Handicap",
+   "distance": "1m 142y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Book Of Life",
+     "trainer": "P Morris",
+     "jockey": "Mr Lucas Murphy",
+     "claim": 5,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 7,
+     "form": "246243",
+     "days": 14,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    },
+    {
+     "horse": "King of The Dance",
+     "trainer": "B J Llewellyn",
+     "jockey": "Miss Jessica Llewellyn",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 10,
+     "form": "24-4524",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": null
+    },
+    {
+     "horse": "Port Louis",
+     "trainer": "B J Llewellyn",
+     "jockey": "Miss C Edwards",
+     "claim": 7,
+     "odds": "40/1",
+     "dec": 41.0,
+     "cloth": 13,
+     "form": "80-3920",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 914080,
+   "time": "19:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Get The Inside Track With raceday-ready.com Handicap",
+   "distance": "5f 21y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Isla Bella",
+     "trainer": "Joey Ramsden",
+     "jockey": "Tom Kiely-Marshall",
+     "claim": 5,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 10,
+     "form": "872950",
+     "days": 3,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-04-24",
+      "days": 3,
+      "meeting": "Doncaster",
+      "time": "12:40",
+      "distance": "5f 3y",
+      "race": "Grace And Dotty Handicap",
+      "class": "6",
+      "going": "Good to Firm (Good in places)",
+      "odds": "33/1",
+      "pos": 11,
+      "runners": 14,
+      "result": "11th",
+      "comment": "Held up behind leaders of far side group, ridden over 1f out, weakened final furlong"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 7,
+  "wins": 0,
+  "pending": 0,
+  "staked": 7.0,
+  "returned": 0.0,
+  "pnl": -7.0,
+  "roi": -100.0
+ }
+}

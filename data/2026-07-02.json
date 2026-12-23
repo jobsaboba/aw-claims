@@ -1,0 +1,113 @@
+{
+ "app": "aw-claims",
+ "date": "2026-07-02",
+ "generated": "2026-12-22T11:11:03+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 2,
+  "races": 2,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 2,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 926194,
+   "time": "16:33",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Unibet Supporting Safer Gambling Novice Stakes (GBB Race) (Div 2)",
+   "distance": "7f",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard to slow",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Cortado Girl",
+     "trainer": "Hayley Burton",
+     "jockey": "Christian Howarth",
+     "claim": 3,
+     "odds": "250/1",
+     "dec": 251.0,
+     "cloth": 7,
+     "form": "9-7",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-06-18",
+      "days": 14,
+      "meeting": "Lingfield",
+      "time": "19:10",
+      "distance": "6f",
+      "race": "Free Bets On attheraces.com Restricted Novice Stakes (GBB Race)",
+      "class": "4",
+      "going": "Good (Good to Firm in places)",
+      "odds": "100/1",
+      "pos": 7,
+      "runners": 8,
+      "result": "7th",
+      "comment": "Went to post early, chased leaders, pushed along 2f out, faded over 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 925600,
+   "time": "18:08",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Unibet More Extra Place Races Handicap (Div 2)",
+   "distance": "1m",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Farasi Lane",
+     "trainer": "Dr R Newland",
+     "jockey": "Charlie Bell",
+     "claim": 7,
+     "odds": "9/1",
+     "dec": 10.0,
+     "cloth": 6,
+     "form": "114655",
+     "days": 3,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 2,
+  "wins": 0,
+  "pending": 0,
+  "staked": 2.0,
+  "returned": 0.0,
+  "pnl": -2.0,
+  "roi": -100.0
+ }
+}

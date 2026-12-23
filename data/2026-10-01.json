@@ -1,0 +1,157 @@
+{
+ "app": "aw-claims",
+ "date": "2026-10-01",
+ "generated": "2026-12-22T11:11:10+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 2,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 3,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 941148,
+   "time": "16:00",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Follow AtTheRaces On Instagram Handicap",
+   "distance": "1m 4f 98y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Sogniamo",
+     "trainer": "D O'Meara",
+     "jockey": "C J Whiteley",
+     "claim": 5,
+     "odds": "40/1",
+     "dec": 41.0,
+     "cloth": 9,
+     "form": "175688",
+     "days": 11,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-09-20",
+      "days": 11,
+      "meeting": "Hamilton",
+      "time": "15:30",
+      "distance": "1m 1f 35y",
+      "race": "Every Race Live On Racing TV Handicap",
+      "class": "5",
+      "going": "Heavy (Soft in places)",
+      "odds": "50/1",
+      "pos": 8,
+      "runners": 9,
+      "result": "8th",
+      "comment": "Midfield, ridden over 3f out, soon outpaced, tailed off over 1f out"
+     }
+    },
+    {
+     "horse": "Sophiesticate",
+     "trainer": "R M Smith",
+     "jockey": "Shay Farmer",
+     "claim": 5,
+     "odds": "80/1",
+     "dec": 81.0,
+     "cloth": 10,
+     "form": "333168",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-09-18",
+      "days": 13,
+      "meeting": "Ayr",
+      "time": "16:20",
+      "distance": "1m 5f 26y",
+      "race": "Slater Menswear Handicap",
+      "class": "5",
+      "going": "Soft",
+      "odds": "80/1",
+      "pos": 8,
+      "runners": 10,
+      "result": "8th",
+      "comment": "Midfield, ridden and lost position 3f out, soon tailed off"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 941152,
+   "time": "18:00",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Download The Raceday Ready App Fillies' Handicap",
+   "distance": "6f",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Mae Amor",
+     "trainer": "R Menzies",
+     "jockey": "Tom Kiely-Marshall",
+     "claim": 3,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 7,
+     "form": "964347",
+     "days": 11,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": {
+      "date": "2026-09-20",
+      "days": 11,
+      "meeting": "Hamilton",
+      "time": "14:30",
+      "distance": "6f 6y",
+      "race": "Molton Brown Luxury Fragrance Fillies' Handicap",
+      "class": "4",
+      "going": "Heavy (Soft in places)",
+      "odds": "9/2",
+      "pos": 7,
+      "runners": 8,
+      "result": "7th",
+      "comment": "Tracked leader, ridden and headway to lead over 1f out, soon headed, weakened quickly inside final furlong"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 3,
+  "wins": 0,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 0.0,
+  "pnl": -3.0,
+  "roi": -100.0
+ }
+}

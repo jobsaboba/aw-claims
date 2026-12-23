@@ -1,0 +1,329 @@
+{
+ "app": "aw-claims",
+ "date": "2026-02-27",
+ "generated": "2026-12-22T11:10:50+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 9,
+  "races": 7,
+  "meetings": 2,
+  "winners": 1,
+  "settled": 9,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "5": 3,
+   "7": 4
+  }
+ },
+ "races": [
+  {
+   "race_id": 904887,
+   "time": "13:42",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite AWC Apprentice Handicap",
+   "distance": "1m 2f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Bownder",
+     "trainer": "J G Portman",
+     "jockey": "Olivia Tubb",
+     "claim": 5,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 2,
+     "form": "7134-38",
+     "days": 13,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905079,
+   "time": "16:25",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Book Online At DundalkStadium.com Maiden",
+   "distance": "6f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Oxford Circus",
+     "trainer": "D Hogan",
+     "jockey": "Elizabeth Gale",
+     "claim": 7,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 1,
+     "form": "37",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 904893,
+   "time": "16:53",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "BetMGM AWC Mile Trial Handicap",
+   "distance": "1m 1y",
+   "class": "2",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Popmaster",
+     "trainer": "E Walker",
+     "jockey": "Ashley Lewis",
+     "claim": 5,
+     "odds": "11/2",
+     "dec": 6.5,
+     "cloth": 1,
+     "form": "04-3212",
+     "days": 2,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905080,
+   "time": "17:00",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Dundalk Winter Series Leading Trainer & Jockey Championship Handicap",
+   "distance": "7f",
+   "class": "",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Incredible Army",
+     "trainer": "Jack Foley",
+     "jockey": "Nicola Burns",
+     "claim": 5,
+     "odds": "16/1",
+     "dec": 17.0,
+     "cloth": 2,
+     "form": "00-01",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 11,
+     "result": "11th",
+     "last_run": {
+      "date": "2026-02-13",
+      "days": 14,
+      "meeting": "Dundalk",
+      "time": "18:30",
+      "distance": "6f",
+      "race": "BAR 1 Betting & Casino Rated Race",
+      "class": "",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 1,
+      "runners": 3,
+      "result": "1st",
+      "comment": "Jumped slightly awkwardly from stalls, soon tracked leader in 2nd, pressed leader and ridden 2f out, under pressure in 3rd over 1f out, stayed on and ran around slightly inside final furlong, led last 50 yards, kept on well"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 905081,
+   "time": "17:30",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "BAR 1 Betting 'Download Our App For Cheltenham' Handicap",
+   "distance": "1m",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Lahore Da King",
+     "trainer": "A Mullins",
+     "jockey": "Iqbal Khan",
+     "claim": 7,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 12,
+     "form": "7511-42",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905083,
+   "time": "18:30",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "New Saddle Bar At Dundalk Stadium Handicap",
+   "distance": "1m 4f",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Benavente",
+     "trainer": "D Hogan",
+     "jockey": "Julian Pietropaolo",
+     "claim": 7,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 2,
+     "form": "11-8764",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 2,
+     "result": "2nd",
+     "last_run": null
+    },
+    {
+     "horse": "Electric Beauty",
+     "trainer": "M Mulvany",
+     "jockey": "Wesley Joyce",
+     "claim": 3,
+     "odds": "40/1",
+     "dec": 41.0,
+     "cloth": 13,
+     "form": "5556-80",
+     "days": 7,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 11,
+     "result": "11th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905085,
+   "time": "19:30",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Put The Fun Into Fundraising At Dundalk Maiden",
+   "distance": "1m 2f 150y",
+   "class": "",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Areyousure",
+     "trainer": "D Dias",
+     "jockey": "Yudish Geerdharry",
+     "claim": 7,
+     "odds": "150/1",
+     "dec": 151.0,
+     "cloth": 1,
+     "form": "0",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-02-13",
+      "days": 14,
+      "meeting": "Dundalk",
+      "time": "17:30",
+      "distance": "1m",
+      "race": "Put The Fun In Fundraising At Dundalk Maiden",
+      "class": "",
+      "going": "Standard",
+      "odds": "80/1",
+      "pos": 10,
+      "runners": 12,
+      "result": "10th",
+      "comment": "Dwelt and towards rear, ridden and no impression 2f out"
+     }
+    },
+    {
+     "horse": "Peshwari Nan",
+     "trainer": "J C McConnell",
+     "jockey": "Siobhan Rutledge",
+     "claim": 3,
+     "odds": "200/1",
+     "dec": 201.0,
+     "cloth": 12,
+     "form": "8",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 12,
+     "result": "12th",
+     "last_run": {
+      "date": "2026-02-13",
+      "days": 14,
+      "meeting": "Dundalk",
+      "time": "17:30",
+      "distance": "1m",
+      "race": "Put The Fun In Fundraising At Dundalk Maiden",
+      "class": "",
+      "going": "Standard",
+      "odds": "200/1",
+      "pos": 8,
+      "runners": 12,
+      "result": "8th",
+      "comment": "Towards rear, ridden and some progress 2f out, no extra over 1f out"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 9,
+  "wins": 1,
+  "pending": 0,
+  "staked": 9.0,
+  "returned": 12.0,
+  "pnl": 3.0,
+  "roi": 33.3
+ }
+}

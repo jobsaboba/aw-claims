@@ -1,0 +1,16 @@
+{
+  "name": "AW Claims — all-weather longshots with a claiming jockey",
+  "short_name": "AW Claims",
+  "description": "UK & Ireland all-weather runners over 5/1, last ran 1–14 days ago, with a claiming jockey on. Daily qualifiers and the 2026 £1 level-stake replay.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050a10",
+  "theme_color": "#050a10",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

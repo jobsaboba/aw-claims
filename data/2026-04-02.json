@@ -1,0 +1,145 @@
+{
+ "app": "aw-claims",
+ "date": "2026-04-02",
+ "generated": "2026-12-22T11:10:56+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 3,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 3,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 1,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 910228,
+   "time": "17:48",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Midnite A Next Generation Betting App Handicap",
+   "distance": "4f 214y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Street Life",
+     "trainer": "P Morris",
+     "jockey": "Myla Coppins",
+     "claim": 7,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 7,
+     "form": "325650",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-03-28",
+      "days": 5,
+      "meeting": "Southwell",
+      "time": "17:00",
+      "distance": "4f 214y",
+      "race": "Join The Midnite Movement Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 11,
+      "runners": 11,
+      "result": "11th",
+      "comment": "Mid-division, ridden and edged left over 1f out, never involved"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 910229,
+   "time": "18:18",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Win 250,000 With BetMGM's Golden Goals Handicap",
+   "distance": "7f 14y",
+   "class": "5",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Everydaysasaturday",
+     "trainer": "D Carroll",
+     "jockey": "Zak Wheatley",
+     "claim": 3,
+     "odds": "22/1",
+     "dec": 23.0,
+     "cloth": 7,
+     "form": "5686-6",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 910231,
+   "time": "19:18",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Create Your Bet Builders At Midnite Handicap",
+   "distance": "1m 3f 23y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Latin",
+     "trainer": "James Owen",
+     "jockey": "Ashley Lewis",
+     "claim": 5,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 1,
+     "form": "146491",
+     "days": 6,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": null
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 3,
+  "wins": 0,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 0.0,
+  "pnl": -3.0,
+  "roi": -100.0
+ }
+}

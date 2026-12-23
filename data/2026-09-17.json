@@ -1,0 +1,127 @@
+{
+ "app": "aw-claims",
+ "date": "2026-09-17",
+ "generated": "2026-12-22T11:11:09+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 2,
+  "races": 2,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 2,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 938811,
+   "time": "19:00",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Free Race Replays On attheraces.com Handicap",
+   "distance": "4f 214y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Tommie's Angel",
+     "trainer": "R Menzies",
+     "jockey": "Alfie Redman",
+     "claim": 7,
+     "odds": "28/1",
+     "dec": 29.0,
+     "cloth": 9,
+     "form": "47057",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-09-03",
+      "days": 14,
+      "meeting": "Newcastle",
+      "time": "16:10",
+      "distance": "6f",
+      "race": "Sky Sports Racing Sky 415 Handicap (Div 1)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "25/1",
+      "pos": 7,
+      "runners": 7,
+      "result": "7th",
+      "comment": "Took keen hold, prominent, led over 2f out, ridden and headed over 1f out, weakened inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 938812,
+   "time": "19:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Download The At The Races App Novice Amateur Jockeys' Handicap",
+   "distance": "1m 3f 23y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Cavalry Call",
+     "trainer": "P Morris",
+     "jockey": "Miss Grace Barr",
+     "claim": 3,
+     "odds": "66/1",
+     "dec": 67.0,
+     "cloth": 7,
+     "form": "7-87000",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-09-03",
+      "days": 14,
+      "meeting": "Haydock",
+      "time": "12:30",
+      "distance": "1m 3f 140y",
+      "race": "100% RacingTV Profits Back To Racing Amateur Jockeys' Handicap",
+      "class": "5",
+      "going": "Soft (Good to Soft in places)",
+      "odds": "150/1",
+      "pos": 11,
+      "runners": 11,
+      "result": "11th",
+      "comment": "Midfield, outpaced and dropped to last over 5f out, tailed off from 3f out"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 2,
+  "wins": 0,
+  "pending": 0,
+  "staked": 2.0,
+  "returned": 0.0,
+  "pnl": -2.0,
+  "roi": -100.0
+ }
+}

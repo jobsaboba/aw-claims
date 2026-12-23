@@ -1,0 +1,142 @@
+{
+ "app": "aw-claims",
+ "date": "2026-08-25",
+ "generated": "2026-12-22T11:11:06+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 3,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 934787,
+   "time": "13:30",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Smarter Gambling Starts At gambling.com Apprentice Handicap",
+   "distance": "1m 1y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Thapa VC",
+     "trainer": "M G Rimell",
+     "jockey": "Toby Moore",
+     "claim": 5,
+     "odds": "18/1",
+     "dec": 19.0,
+     "cloth": 3,
+     "form": "325118",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-08-15",
+      "days": 10,
+      "meeting": "Doncaster",
+      "time": "14:37",
+      "distance": "7f 6y",
+      "race": "Phase Eight At Meadowhall Handicap",
+      "class": "5",
+      "going": "Good to Firm",
+      "odds": "11/1",
+      "pos": 8,
+      "runners": 12,
+      "result": "8th",
+      "comment": "Took keen hold, held up in midfield, ridden over 1f out, kept on, nearest finish"
+     }
+    },
+    {
+     "horse": "Renesmee",
+     "trainer": "Michael Keady",
+     "jockey": "K S McHugh",
+     "claim": 5,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 5,
+     "form": "526065",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-08-15",
+      "days": 10,
+      "meeting": "Newmarket",
+      "time": "15:25",
+      "distance": "1m",
+      "race": "Betway Free Bet Club Fillies' Handicap",
+      "class": "5",
+      "going": "Good to Firm",
+      "odds": "20/1",
+      "pos": 5,
+      "runners": 5,
+      "result": "5th",
+      "comment": "Wore hood to post, prominent, chased along into lead after 2f, shaken up and headed over 1f out, soon weakened and tailed off"
+     }
+    },
+    {
+     "horse": "Nezeeh",
+     "trainer": "J & S Best",
+     "jockey": "Olivia Tubb",
+     "claim": 3,
+     "odds": "100/1",
+     "dec": 101.0,
+     "cloth": 7,
+     "form": "090880",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-08-12",
+      "days": 13,
+      "meeting": "Kempton",
+      "time": "17:30",
+      "distance": "7f",
+      "race": "Unibet Support Safer Gambling Handicap (Div 1)",
+      "class": "4",
+      "going": "Standard / Slow",
+      "odds": "150/1",
+      "pos": 10,
+      "runners": 11,
+      "result": "10th",
+      "comment": "Always towards rear"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 3,
+  "wins": 0,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 0.0,
+  "pnl": -3.0,
+  "roi": -100.0
+ }
+}

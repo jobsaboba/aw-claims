@@ -1,0 +1,205 @@
+{
+ "app": "aw-claims",
+ "date": "2026-02-24",
+ "generated": "2026-12-22T11:10:50+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 5,
+  "races": 4,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 5,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 4
+  }
+ },
+ "races": [
+  {
+   "race_id": 904316,
+   "time": "14:12",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite, Building The Future Of Betting Handicap (GBBPlus Race)",
+   "distance": "1m 2f 42y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Golspie",
+     "trainer": "P Morris",
+     "jockey": "Tom Kiely-Marshall",
+     "claim": 5,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 6,
+     "form": "16-2556",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 904317,
+   "time": "14:42",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Join The Midnite Movement Handicap",
+   "distance": "5f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Shatin Venture",
+     "trainer": "Miss L A Perratt",
+     "jockey": "Amie Waugh",
+     "claim": 3,
+     "odds": "9/1",
+     "dec": 10.0,
+     "cloth": 10,
+     "form": "333-042",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-02-15",
+      "days": 9,
+      "meeting": "Newcastle",
+      "time": "17:12",
+      "distance": "5f",
+      "race": "Midnite Are Upping The Betting Game Handicap (Rider Restricted Race)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "12/1",
+      "pos": 2,
+      "runners": 9,
+      "result": "2nd",
+      "comment": "Raced far side, towards rear, pushed along 2f out, ridden and ran on over 1f out, pressed leader final 100yds, just held closing stages"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 904319,
+   "time": "15:42",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite Are Upping The Betting Game Handicap",
+   "distance": "6f",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Dandy Magic",
+     "trainer": "J S Goldie",
+     "jockey": "Lauren Young",
+     "claim": 5,
+     "odds": "11/2",
+     "dec": 6.5,
+     "cloth": 3,
+     "form": "138-523",
+     "days": 5,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": null
+    },
+    {
+     "horse": "Novak",
+     "trainer": "I Jardine",
+     "jockey": "Mohammed Tabti",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 10,
+     "form": "66-6742",
+     "days": 9,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 905002,
+   "time": "17:42",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Win 250,000 With BetMGM's Golden Goals Handicap",
+   "distance": "1m 5y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Wyvern",
+     "trainer": "P Morris",
+     "jockey": "C Horgan",
+     "claim": 5,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 9,
+     "form": "1-23478",
+     "days": 5,
+     "runs_window": 2,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-02-19",
+      "days": 5,
+      "meeting": "Newcastle",
+      "time": "18:00",
+      "distance": "7f 14y",
+      "race": "Bet 10 Get 40 With BetMGM Handicap (Rider Restricted Race)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "6/1",
+      "pos": 8,
+      "runners": 8,
+      "result": "8th",
+      "comment": "Midfield, outpaced 2f out, weakened quickly final furlong, detached towards finish"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 5,
+  "wins": 0,
+  "pending": 0,
+  "staked": 5.0,
+  "returned": 0.0,
+  "pnl": -5.0,
+  "roi": -100.0
+ }
+}

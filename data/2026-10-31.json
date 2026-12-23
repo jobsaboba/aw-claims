@@ -1,0 +1,82 @@
+{
+ "app": "aw-claims",
+ "date": "2026-10-31",
+ "generated": "2026-12-23T05:27:51+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": false,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 1,
+  "doubtful": 0,
+  "by_claim": {
+   "5": 1
+  }
+ },
+ "ledger": {
+  "settled": 1,
+  "wins": 0,
+  "pending": 0,
+  "staked": 1.0,
+  "returned": 0.0,
+  "pnl": -1.0,
+  "roi": -100.0
+ },
+ "races": [
+  {
+   "race_id": 946354,
+   "time": "16:35",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "ARC All Weather Bonus Is Back Handicap (Div 2)",
+   "distance": "1m 13y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Zabriskie Point",
+     "trainer": "A McGuinness",
+     "jockey": "Harry Vigors",
+     "claim": 5,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 3,
+     "form": "575358",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 7,
+     "result": "7th",
+     "last_run": {
+      "date": "2026-10-29",
+      "days": 2,
+      "meeting": "Southwell",
+      "time": "18:30",
+      "distance": "7f 15y",
+      "race": "AWC Season 14 Has Begun Handicap (Div 2)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "4/1",
+      "pos": 8,
+      "runners": 13,
+      "result": "8th",
+      "comment": "Midfield, shaken up over 2f out, plugged on same pace inside final furlong"
+     }
+    }
+   ]
+  }
+ ]
+}

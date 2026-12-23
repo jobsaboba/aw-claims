@@ -1,0 +1,81 @@
+{
+ "app": "aw-claims",
+ "date": "2026-09-19",
+ "generated": "2026-12-22T11:11:09+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 1,
+  "doubtful": 0,
+  "by_claim": {
+   "5": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 939224,
+   "time": "19:30",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Get The Inside Track With raceday-ready.com Apprentice Handicap",
+   "distance": "1m 5y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Falcon Nine",
+     "trainer": "I Jardine",
+     "jockey": "Cara Tuke",
+     "claim": 5,
+     "odds": "17/2",
+     "dec": 9.5,
+     "cloth": 3,
+     "form": "922280",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-09-09",
+      "days": 10,
+      "meeting": "Redcar",
+      "time": "15:54",
+      "distance": "7f 219y",
+      "race": "Watch Race Replays On Racing TV Handicap",
+      "class": "6",
+      "going": "Good (Good to Firm in places)",
+      "odds": "9/1",
+      "pos": 11,
+      "runners": 19,
+      "result": "11th",
+      "comment": "Held up in rear far side, modest headway 2f out, outpaced inside final 110yds, weakened towards finish"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 1,
+  "wins": 0,
+  "pending": 0,
+  "staked": 1.0,
+  "returned": 0.0,
+  "pnl": -1.0,
+  "roi": -100.0
+ }
+}

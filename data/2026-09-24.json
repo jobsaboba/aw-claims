@@ -1,0 +1,218 @@
+{
+ "app": "aw-claims",
+ "date": "2026-09-24",
+ "generated": "2026-12-22T11:11:09+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 4,
+  "races": 4,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 4,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "5": 1,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 939968,
+   "time": "15:58",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Follow AtTheRaces On X Nursery",
+   "distance": "7f 15y",
+   "class": "6",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Claret And Blues",
+     "trainer": "R A Fahey",
+     "jockey": "Warren Fentiman",
+     "claim": 3,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 11,
+     "form": "536653",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-09-14",
+      "days": 10,
+      "meeting": "Thirsk",
+      "time": "13:51",
+      "distance": "6f",
+      "race": "Patrick Hibbert-Foy Memorial Nursery",
+      "class": "6",
+      "going": "Good (Good to Firm in places)",
+      "odds": "11/1",
+      "pos": 3,
+      "runners": 16,
+      "result": "3rd",
+      "comment": "In rear, pushed along 3f out, ridden and headway over 2f out, switched left over 1f out, no impression until stayed on inside final furlong, nearest finish"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 939971,
+   "time": "17:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Free Bets On attheraces.com Novice Stakes (GBB Race)",
+   "distance": "6f 17y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "The Stony Baker",
+     "trainer": "L Williamson",
+     "jockey": "S C Cronin",
+     "claim": 3,
+     "odds": "500/1",
+     "dec": 501.0,
+     "cloth": 8,
+     "form": "9",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": {
+      "date": "2026-09-11",
+      "days": 13,
+      "meeting": "Chester",
+      "time": "12:37",
+      "distance": "6f 17y",
+      "race": "Neaves & Co EBF Restricted Novice Stakes (GBB Race)",
+      "class": "5",
+      "going": "Good to Soft (Soft in places)",
+      "odds": "200/1",
+      "pos": 9,
+      "runners": 9,
+      "result": "9th",
+      "comment": "Slow start, held up in rear, ridden over 2f out, never involved"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 939974,
+   "time": "19:00",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Sky Sports Racing Sky 415 Fillies' Handicap",
+   "distance": "1m 3f 24y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Affection",
+     "trainer": "D Pipe",
+     "jockey": "Alfie Redman",
+     "claim": 7,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 7,
+     "form": "113466",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-09-12",
+      "days": 12,
+      "meeting": "Lingfield",
+      "time": "13:13",
+      "distance": "1m 4f 1y",
+      "race": "Sky Sports Racing Virgin 512 Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "33/1",
+      "pos": 6,
+      "runners": 9,
+      "result": "6th",
+      "comment": "Held up towards rear, pushed along in 5th 2f out, ridden and no impression over 1f out, kept on one pace"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 939975,
+   "time": "19:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "attheraces.com/marketmovers Selling Handicap",
+   "distance": "1m 3f 24y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Freddy Robinson",
+     "trainer": "B Ellison",
+     "jockey": "C J Whiteley",
+     "claim": 5,
+     "odds": "17/2",
+     "dec": 9.5,
+     "cloth": 5,
+     "form": "642224",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-09-16",
+      "days": 8,
+      "meeting": "Beverley",
+      "time": "13:08",
+      "distance": "1m 1f 207y",
+      "race": "Season Finale Is Next Tuesday Selling Handicap",
+      "class": "5",
+      "going": "Good (Good to Firm in places)",
+      "odds": "18/1",
+      "pos": 4,
+      "runners": 10,
+      "result": "4th",
+      "comment": "Midfield, denied clear run over 1f out, ridden inside final furlong, ran on but not pace to challenge leading trio towards finish"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 4,
+  "wins": 0,
+  "pending": 0,
+  "staked": 4.0,
+  "returned": 0.0,
+  "pnl": -4.0,
+  "roi": -100.0
+ }
+}

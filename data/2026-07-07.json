@@ -1,0 +1,81 @@
+{
+ "app": "aw-claims",
+ "date": "2026-07-07",
+ "generated": "2026-12-22T11:11:03+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 1,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 926415,
+   "time": "17:10",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Get Raceday Ready Handicap",
+   "distance": "1m 142y",
+   "class": "5",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "River Wharfe",
+     "trainer": "A W Carroll",
+     "jockey": "Matthew Slater",
+     "claim": 7,
+     "odds": "100/1",
+     "dec": 101.0,
+     "cloth": 12,
+     "form": "718606",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": {
+      "date": "2026-06-25",
+      "days": 12,
+      "meeting": "Nottingham",
+      "time": "10:30",
+      "distance": "1m 75y",
+      "race": "Cambion Electronics 65 Years In Manufacturing 'Hands And Heels' Apprentice Handicap",
+      "class": "6",
+      "going": "Good to Firm (Good in places)",
+      "odds": "33/1",
+      "pos": 6,
+      "runners": 8,
+      "result": "6th",
+      "comment": "Steadied into rear soon after start, always towards rear"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 1,
+  "wins": 0,
+  "pending": 0,
+  "staked": 1.0,
+  "returned": 0.0,
+  "pnl": -1.0,
+  "roi": -100.0
+ }
+}

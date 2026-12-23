@@ -1,0 +1,157 @@
+{
+ "app": "aw-claims",
+ "date": "2026-10-20",
+ "generated": "2026-12-22T11:11:13+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 2,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 3,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 944384,
+   "time": "17:00",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+   "distance": "1m 5y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Tee Aitch Aye",
+     "trainer": "I Jardine",
+     "jockey": "Cara Tuke",
+     "claim": 7,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 4,
+     "form": "632145",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": {
+      "date": "2026-10-12",
+      "days": 8,
+      "meeting": "Musselburgh",
+      "time": "12:47",
+      "distance": "1m 208y",
+      "race": "Join Racing TV Now Amateur Jockeys' Handicap",
+      "class": "5",
+      "going": "Good to Soft",
+      "odds": "4/1",
+      "pos": 5,
+      "runners": 8,
+      "result": "5th",
+      "comment": "Prominent, dropped to midfield before halfway, raced towards centre and outpaced over 1f out, ridden inside final furlong, weakened inside final 110yds"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 944389,
+   "time": "19:30",
+   "meeting": "Newcastle",
+   "country": "ENG",
+   "name": "Midnite It's Actually Pretty Good Apprentice Handicap",
+   "distance": "6f",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Woolridge",
+     "trainer": "S Dixon",
+     "jockey": "Mikkel Mortensen",
+     "claim": 3,
+     "odds": "7/1",
+     "dec": 8.0,
+     "cloth": 6,
+     "form": "395481",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-10-12",
+      "days": 8,
+      "meeting": "Newcastle",
+      "time": "19:30",
+      "distance": "6f",
+      "race": "Free Digital Racecard At raceday-ready.com Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "11/2",
+      "pos": 1,
+      "runners": 12,
+      "result": "1st",
+      "comment": "Made all, pushed along 2f out, ridden over 1f out, went two lengths clear inside final furlong, reduced lead near finish, just held on"
+     }
+    },
+    {
+     "horse": "Pit Boss",
+     "trainer": "L Bailey",
+     "jockey": "C Horgan",
+     "claim": 3,
+     "odds": "8/1",
+     "dec": 9.0,
+     "cloth": 8,
+     "form": "313908",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 3,
+     "result": "3rd",
+     "last_run": {
+      "date": "2026-10-12",
+      "days": 8,
+      "meeting": "Newcastle",
+      "time": "17:30",
+      "distance": "6f",
+      "race": "Download The Raceday Ready App Handicap (Div 1)",
+      "class": "5",
+      "going": "Standard",
+      "odds": "33/1",
+      "pos": 8,
+      "runners": 12,
+      "result": "8th",
+      "comment": "Slowly away, towards rear, pushed along and headway when not clear run over 2f out, waiting for room over 1f out, kept on near finish, never nearer"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 3,
+  "wins": 0,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 0.0,
+  "pnl": -3.0,
+  "roi": -100.0
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "app": "aw-claims",
+ "date": "2026-09-23",
+ "generated": "2026-12-22T11:11:09+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 3,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 3,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 2
+  }
+ },
+ "races": [
+  {
+   "race_id": 939775,
+   "time": "16:30",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Racing TV Fillies' Handicap",
+   "distance": "1m",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard to slow",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Sunshine And Roses",
+     "trainer": "J Channon",
+     "jockey": "Rose Dawes",
+     "claim": 5,
+     "odds": "13/2",
+     "dec": 7.5,
+     "cloth": 9,
+     "form": "712202",
+     "days": 11,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 6,
+     "result": "6th",
+     "last_run": {
+      "date": "2026-09-12",
+      "days": 11,
+      "meeting": "Lingfield",
+      "time": "16:47",
+      "distance": "1m 1y",
+      "race": "Fountain Workshop Celebration Fillies' Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "4/1",
+      "pos": 2,
+      "runners": 4,
+      "result": "2nd",
+      "comment": "Raced in third, asked for effort approaching final furlong, went second final furlong, kept on but held by winner"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 939776,
+   "time": "17:00",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Unibet/EBF Fillies' Novice Stakes (GBB Race)",
+   "distance": "6f",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard to slow",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Lady Of Lucca",
+     "trainer": "Martin Dunne",
+     "jockey": "Alice Bond",
+     "claim": 5,
+     "odds": "150/1",
+     "dec": 151.0,
+     "cloth": 6,
+     "form": "35",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": {
+      "date": "2026-09-10",
+      "days": 13,
+      "meeting": "Lingfield",
+      "time": "14:48",
+      "distance": "6f 1y",
+      "race": "Download The At The Races App Maiden Stakes (GBB Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "40/1",
+      "pos": 5,
+      "runners": 10,
+      "result": "5th",
+      "comment": "Shifted right start, chased leaders, lost position halfway, pushed along 2f out and beaten"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 939781,
+   "time": "19:30",
+   "meeting": "Kempton",
+   "country": "ENG",
+   "name": "Unibet 40,000+ Live Streamed Events Handicap",
+   "distance": "1m 2f 219y",
+   "class": "6",
+   "age": "4YO plus",
+   "going": "Standard to slow",
+   "runners_total": 14,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Maywedance",
+     "trainer": "J G M O'Shea",
+     "jockey": "Ashley Lewis",
+     "claim": 3,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 13,
+     "form": "133585",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-09-09",
+      "days": 14,
+      "meeting": "Kempton",
+      "time": "19:00",
+      "distance": "1m 2f 219y",
+      "race": "Bet 20 Pound Get 20 Pound With Unibet Handicap",
+      "class": "6",
+      "going": "Standard / Slow",
+      "odds": "22/1",
+      "pos": 5,
+      "runners": 12,
+      "result": "5th",
+      "comment": "Rear mid-division, improved well over 1f out, pushed along over 1f out and ran on, never nearer"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 3,
+  "wins": 0,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 0.0,
+  "pnl": -3.0,
+  "roi": -100.0
+ }
+}

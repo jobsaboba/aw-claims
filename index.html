@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#050a10">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AW Claims">
+<meta name="description" content="AW Claims — UK &amp; Ireland all-weather runners over 5/1, last ran 1–14 days ago, with a claiming jockey on. Daily picks, 2026 replay and records.">
+<title>AW Claims — all-weather longshots with a claiming jockey</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header>
+  <div class="brandwrap">
+    <img class="logo" src="icons/icon-192.png" alt="AW Claims">
+    <div class="brand">
+      <div class="bname">AW <b>Claims</b></div>
+      <small>all-weather · over 5/1 · ran ≤14d · claiming jockey</small>
+    </div>
+  </div>
+  <div class="topbtns">
+    <button class="iconbtn" id="installBtn" hidden>Install</button>
+    <button class="iconbtn" id="reload" title="Refresh" aria-label="Refresh data">⟳</button>
+  </div>
+</header>
+
+<div class="banner" id="installBanner">
+  <b>Add to Home Screen</b> to install:<br>
+  iPhone — Share&nbsp;⬆️ → “Add to Home Screen”<br>
+  Android Chrome — ⋮ menu → “Add to Home screen”
+</div>
+<div class="banner blue" id="offline">You're offline — showing the last downloaded card.</div>
+
+<section class="hero" id="hero">
+  <div class="hero-top">
+    <div>
+      <div class="label" id="heroLabel">2026 replay · £1 level win-only</div>
+      <div class="hero-pl" id="heroPl">—</div>
+      <div class="sub" id="heroSub">loading the season record…</div>
+    </div>
+    <div class="hero-right">
+      <div class="stakebox">
+        <span>Qualifiers</span>
+        <b id="heroQual">—</b>
+        <span class="split" id="heroSplit">—</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-grid">
+    <div><span>Bets</span><b id="heroBets">—</b></div>
+    <div><span>Wins</span><b id="heroWins">—</b></div>
+    <div><span>Win %</span><b id="heroWin">—</b></div>
+    <div><span>ROI</span><b id="heroRoi">—</b></div>
+  </div>
+</section>
+
+<nav class="tabs" role="tablist" aria-label="App sections">
+  <button class="tab on" data-tab="day" role="tab" aria-selected="true">Day</button>
+  <button class="tab" data-tab="season" role="tab" aria-selected="false">Season</button>
+  <button class="tab" data-tab="rules" role="tab" aria-selected="false">Rules</button>
+</nav>
+
+<main>
+  <!-- DAY -->
+  <section id="tab-day" class="tabpane">
+    <div class="datenav">
+      <button class="navbtn" id="prevDay" aria-label="Previous day">‹</button>
+      <input class="datepick" id="datePick" type="date" aria-label="Choose a date">
+      <button class="navbtn" id="nextDay" aria-label="Next day">›</button>
+      <button class="navbtn wide" id="latestBtn" title="Jump to the latest day">Latest</button>
+    </div>
+    <div class="dayline">
+      <span id="dateLong">—</span>
+      <span class="pill" id="dayRule">over 5/1 · ≤14d · claim</span>
+    </div>
+
+    <div class="summary" id="summary"></div>
+    <div class="daybook" id="daybook"></div>
+
+    <div class="toolbar">
+      <div class="fchips" id="claimFilter"></div>
+    </div>
+    <div class="searchrow">
+      <input id="search" type="search" autocomplete="off" placeholder="Horse, trainer or jockey…" aria-label="Search runners">
+      <select id="course" aria-label="Filter by course"><option value="">All courses</option></select>
+    </div>
+
+    <div id="races"><div class="none">loading…</div></div>
+  </section>
+
+  <!-- SEASON -->
+  <section id="tab-season" class="tabpane" hidden>
+    <div class="season-head">
+      <div>
+        <div class="label">Season replay</div>
+        <h2 id="seasonTitle">2026</h2>
+        <div class="sub" id="seasonPeriod">—</div>
+      </div>
+      <div class="pill" id="seasonRule">£1 level · win-only</div>
+    </div>
+    <div class="statgrid" id="seasonStats"></div>
+
+    <section class="card">
+      <div class="cardhead"><span>Equity curve</span><span class="tiny" id="curveNote">cumulative £1 P/L</span></div>
+      <div id="chart" class="chart"></div>
+      <div class="chartfoot"><span id="chartLow">—</span><span id="chartHigh">—</span></div>
+    </section>
+
+    <section class="card">
+      <div class="cardhead"><span>Month by month</span><span class="tiny">£1 level win-only</span></div>
+      <div class="tablewrap"><table id="monthTable"></table></div>
+    </section>
+
+    <section class="card">
+      <div class="cardhead"><span>By course</span><span class="tiny">settled picks</span></div>
+      <div class="tablewrap"><table id="courseTable"></table></div>
+    </section>
+
+    <section class="card">
+      <div class="cardhead"><span>By claiming allowance</span><span class="tiny">settled picks</span></div>
+      <div class="tablewrap"><table id="claimTable"></table></div>
+    </section>
+
+    <section class="card">
+      <div class="cardhead"><span>Records</span><span class="tiny" id="recordsNote"></span></div>
+      <div id="records" class="records"></div>
+    </section>
+    <p class="footnote">Paper replay only — £1 win-only per qualifying runner at the racecard price (final SP once the card is weighed in). Past results do not guarantee future returns. 18+.</p>
+  </section>
+
+  <!-- RULES -->
+  <section id="tab-rules" class="tabpane" hidden>
+    <section class="card rulecard">
+      <div class="cardhead"><span>The filter</span><span class="tiny">one qualifier = all four</span></div>
+      <div class="rulelist">
+        <div class="ruleitem"><span class="rnum">1</span><div><b>All-weather only</b><small>UK &amp; Ireland all-weather flat races — Wolverhampton, Kempton, Lingfield, Southwell, Chelmsford City, Newcastle and Dundalk. Turf cards at the dual-purpose tracks are out.</small></div></div>
+        <div class="ruleitem"><span class="rnum">2</span><div><b>Over 5/1</b><small>Strictly bigger than 5/1 (decimal &gt; 6.00, so 11/2 and upwards). Non-runners and withdrawn horses are excluded; doubtful runners stay in and are marked.</small></div></div>
+        <div class="ruleitem"><span class="rnum">3</span><div><b>Ran 1–14 days ago</b><small>Last run 14 days ago at the latest and at least one day ago. Debutants and horses returning from a longer break are out.</small></div></div>
+        <div class="ruleitem"><span class="rnum">4</span><div><b>Claiming jockey on</b><small>The declared rider has a published claiming allowance (for example 3 lb, 5 lb, 7 lb or 10 lb). Riders with no claim are out.</small></div></div>
+      </div>
+    </section>
+
+    <section class="card rulecard">
+      <div class="cardhead"><span>The paper record</span><span class="tiny">no bankroll, no compounding</span></div>
+      <ul class="plain">
+        <li><b>£1 level stakes, win-only.</b> Every qualifying runner is backed for £1 to win. A winner returns its decimal price (stake plus profit); anything else loses the £1.</li>
+        <li><b>Odds.</b> Morning cards show the Sporting Life racecard price. Once a race is weighed in the card price is the final SP, and that is what settles the replay.</li>
+        <li><b>Pending races</b> are listed but do not enter the settled P/L until a finishing position is on the card.</li>
+        <li><b>Each qualifier is its own £1 bet</b>, so two qualifiers in one race are two bets.</li>
+        <li><b>Live days freeze at the morning publish.</b> Later refreshes update prices, results and form but do not add hindsight qualifiers; a non-runner drops out.</li>
+        <li><b>Results</b> come from the cached Sporting Life racecards refreshed through the afternoon.</li>
+      </ul>
+    </section>
+
+    <section class="card rulecard">
+      <div class="cardhead"><span>2026 replay — honest headline</span><span class="tiny" id="rulesPeriod"></span></div>
+      <div id="rulesSnapshot" class="snapshot"></div>
+      <p class="smallnote" id="rulesNote"></p>
+    </section>
+
+    <section class="card rulecard">
+      <div class="cardhead"><span>Data &amp; limits</span><span class="tiny">read me</span></div>
+      <ul class="plain">
+        <li><b>Source:</b> Sporting Life racecards parsed into the family <code>ult_store</code>. The card's <code>jockey_claim</code> field is the claim allowance used.</li>
+        <li><b>Claim</b> is recorded as 0 when Sporting Life does not publish one, so a rider without a claim is excluded.</li>
+        <li><b>Prices move.</b> Morning odds are a snapshot; the app updates through the afternoon as cards refresh and races settle.</li>
+        <li><b>Coverage:</b> GB &amp; Ireland racecards only. A last run outside that feed may not appear in the LTO line, but the card's days-since-last-run figure still decides the 14-day gate.</li>
+        <li><b>2026 backfill:</b> days before launch were rebuilt from settled racecards, so their qualifiers use the final card/SP price. From the first live morning onward, the morning selection is frozen. A morning price that has since moved is shown as “was → now”.</li>
+        <li>This is a finder and paper tracker, not betting advice and not a guarantee. 18+. If gambling stops being fun, contact GamCare on 0808 8020 133 or BeGambleAware.</li>
+      </ul>
+    </section>
+    <p class="footnote">Sporting Life racecards via <code>ult_store</code> · built for personal use · not affiliated with Sporting Life or any bookmaker.</p>
+  </section>
+</main>
+
+<footer>
+  <b>AW Claims</b> · all-weather flat · over 5/1 · ran 1–14 days ago · claiming jockey<br>
+  £1 level win-only paper record at the racecard/SP price · results refresh through the afternoon<br>
+  <span id="stamp"></span>
+</footer>
+
+<script src="app.js?v=1" defer></script>
+</body>
+</html>

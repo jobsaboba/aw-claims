@@ -1,0 +1,223 @@
+{
+ "app": "aw-claims",
+ "date": "2026-04-01",
+ "generated": "2026-12-22T11:10:56+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 6,
+  "races": 4,
+  "meetings": 1,
+  "winners": 1,
+  "settled": 6,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "4": 2,
+   "5": 1,
+   "7": 1
+  }
+ },
+ "races": [
+  {
+   "race_id": 910026,
+   "time": "16:15",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Sunday 12th July Ladies Day At Dundalk Stadium Handicap (0-60)",
+   "distance": "5f",
+   "class": "",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Star Reign",
+     "trainer": "R K Watson",
+     "jockey": "Wesley Joyce",
+     "claim": 3,
+     "odds": "80/1",
+     "dec": 81.0,
+     "cloth": 12,
+     "form": "5500-0",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-03-22",
+      "days": 10,
+      "meeting": "Naas",
+      "time": "14:10",
+      "distance": "5f",
+      "race": "DAR Golf Handicap",
+      "class": "",
+      "going": "Soft (Soft to Heavy in places )",
+      "odds": "28/1",
+      "pos": 14,
+      "runners": 15,
+      "result": "14th",
+      "comment": "Prominent on far side, pushed along halfway, ridden and weakened under 2f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 910027,
+   "time": "16:45",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Put The Fun Into Fundraising At Dundalk Handicap",
+   "distance": "6f",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Clonmacash",
+     "trainer": "A McGuinness",
+     "jockey": "Sam Coen",
+     "claim": 5,
+     "odds": "9/1",
+     "dec": 10.0,
+     "cloth": 5,
+     "form": "127734",
+     "days": 12,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 1,
+     "result": "1st",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 910028,
+   "time": "17:15",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "New Saddle Bar At Dundalk Handicap",
+   "distance": "6f",
+   "class": "",
+   "age": "3YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Cause I Like You",
+     "trainer": "M Mulvany",
+     "jockey": "Wesley Joyce",
+     "claim": 3,
+     "odds": "18/1",
+     "dec": 19.0,
+     "cloth": 12,
+     "form": "944-580",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": null
+    }
+   ]
+  },
+  {
+   "race_id": 910030,
+   "time": "18:15",
+   "meeting": "Dundalk",
+   "country": "IRE",
+   "name": "Dundalk Stadium Group Deals Available Apprentice Handicap (0-60)",
+   "distance": "1m",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Mehmar",
+     "trainer": "N Slevin",
+     "jockey": "Robyn Donaghue-Leahy",
+     "claim": 4,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 1,
+     "form": "0-63660",
+     "days": 10,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 8,
+     "result": "8th",
+     "last_run": null
+    },
+    {
+     "horse": "Palazzo Persico",
+     "trainer": "D Hogan",
+     "jockey": "Reese Holohan",
+     "claim": 4,
+     "odds": "14/1",
+     "dec": 15.0,
+     "cloth": 5,
+     "form": "97-0703",
+     "days": 5,
+     "runs_window": 0,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": null
+    },
+    {
+     "horse": "Deep Vein",
+     "trainer": "N Meade",
+     "jockey": "Emily Grifferty",
+     "claim": 7,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 8,
+     "form": "0/006-90",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 9,
+     "result": "9th",
+     "last_run": {
+      "date": "2026-03-27",
+      "days": 5,
+      "meeting": "Dundalk",
+      "time": "18:15",
+      "distance": "7f",
+      "race": "Sunday 12th July Ladies Day At Dundalk Handicap (0-60)",
+      "class": "",
+      "going": "Standard",
+      "odds": "22/1",
+      "pos": 12,
+      "runners": 14,
+      "result": "12th",
+      "comment": "Tracked leaders, 5th halfway, ridden 3f out, no extra 2f out, weakened"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 6,
+  "wins": 1,
+  "pending": 0,
+  "staked": 6.0,
+  "returned": 10.0,
+  "pnl": 4.0,
+  "roi": 66.7
+ }
+}

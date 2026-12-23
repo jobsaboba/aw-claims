@@ -1,0 +1,261 @@
+{
+ "app": "aw-claims",
+ "date": "2026-10-03",
+ "generated": "2026-12-22T11:11:11+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 5,
+  "races": 5,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 5,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 5
+  }
+ },
+ "races": [
+  {
+   "race_id": 941594,
+   "time": "16:20",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "bettingsites.co.uk Best Betting Offers Nursery",
+   "distance": "1m 13y",
+   "class": "5",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "High Hazard",
+     "trainer": "H Palmer",
+     "jockey": "Ashley Lewis",
+     "claim": 3,
+     "odds": "17/2",
+     "dec": 9.5,
+     "cloth": 10,
+     "form": "230050",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 4,
+     "result": "4th",
+     "last_run": {
+      "date": "2026-09-19",
+      "days": 14,
+      "meeting": "Chester",
+      "time": "13:35",
+      "distance": "7f 1y",
+      "race": "John Smith's Nursery",
+      "class": "5",
+      "going": "Heavy (Soft in places)",
+      "odds": "20/1",
+      "pos": 10,
+      "runners": 11,
+      "result": "10th",
+      "comment": "Slowly away, always in rear, weakened over 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 941596,
+   "time": "17:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "bettingsites.co.uk New Customer Offers Restricted Novice Stakes (GBB Race)",
+   "distance": "7f 14y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Without Diamond",
+     "trainer": "Joey Ramsden",
+     "jockey": "Alex Jary",
+     "claim": 3,
+     "odds": "150/1",
+     "dec": 151.0,
+     "cloth": 10,
+     "form": "8",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 10,
+     "result": "10th",
+     "last_run": {
+      "date": "2026-09-24",
+      "days": 9,
+      "meeting": "Southwell",
+      "time": "17:30",
+      "distance": "6f 17y",
+      "race": "Free Bets On attheraces.com Novice Stakes (GBB Race)",
+      "class": "4",
+      "going": "Standard",
+      "odds": "300/1",
+      "pos": 8,
+      "runners": 11,
+      "result": "8th",
+      "comment": "Slowly away, in rear, never figured"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 941598,
+   "time": "18:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "bettingsites.co.uk Every Bookie Compared Handicap",
+   "distance": "6f 16y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Beauzon",
+     "trainer": "Ian Williams",
+     "jockey": "Ryan Kavanagh",
+     "claim": 3,
+     "odds": "100/1",
+     "dec": 101.0,
+     "cloth": 12,
+     "form": "006000",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 13,
+     "result": "13th",
+     "last_run": {
+      "date": "2026-09-26",
+      "days": 7,
+      "meeting": "Southwell",
+      "time": "19:00",
+      "distance": "7f 15y",
+      "race": "Festive Fixtures At Southwell Racecourse Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "150/1",
+      "pos": 12,
+      "runners": 12,
+      "result": "12th",
+      "comment": "Soon prominent, pushed along 3f out, edged right and weakened inside 2f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 941599,
+   "time": "19:00",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "bettingsites.co.uk Find Your Bookmaker Handicap",
+   "distance": "4f 214y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 10,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Popular Dream",
+     "trainer": "D Shaw",
+     "jockey": "Alex Jary",
+     "claim": 3,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 10,
+     "form": "666894",
+     "days": 7,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-09-26",
+      "days": 7,
+      "meeting": "Southwell",
+      "time": "15:10",
+      "distance": "4f 214y",
+      "race": "Gent's Night Sat 24th October Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "22/1",
+      "pos": 4,
+      "runners": 9,
+      "result": "4th",
+      "comment": "Wore hood and went early to post, bumped start, held up towards rear, ridden and headway over 1f out, kept on one pace inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 941600,
+   "time": "19:30",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "bettingsites.co.uk Betting Sites Reviewed Fillies' Handicap",
+   "distance": "1m 6f 21y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 5,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Kindly Queen",
+     "trainer": "C N Kellett",
+     "jockey": "Christian Howarth",
+     "claim": 3,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 5,
+     "form": "253979",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 5,
+     "result": "5th",
+     "last_run": {
+      "date": "2026-09-19",
+      "days": 14,
+      "meeting": "Chester",
+      "time": "16:25",
+      "distance": "1m 6f 87y",
+      "race": "Lord Mayor's Spooktacular Fireworks Apprentice Handicap",
+      "class": "5",
+      "going": "Heavy (Soft in places)",
+      "odds": "66/1",
+      "pos": 9,
+      "runners": 10,
+      "result": "9th",
+      "comment": "In touch with leaders, pushed along over 4f out, lost ground quickly 3f out, behind over 2f out, soon lost touch"
+     }
+    }
+   ]
+  }
+ ],
+ "ledger": {
+  "settled": 5,
+  "wins": 0,
+  "pending": 0,
+  "staked": 5.0,
+  "returned": 0.0,
+  "pnl": -5.0,
+  "roi": -100.0
+ }
+}
