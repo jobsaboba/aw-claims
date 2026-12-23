@@ -1,8 +1,9 @@
 {
  "app": "aw-claims",
  "date": "2026-07-23",
- "generated": "2026-12-22T11:11:04+00:00",
+ "generated": "2026-12-23T05:38:13+00:00",
  "source": "Sporting Life racecards via ult_store",
+ "frozen": false,
  "rule": {
   "scope": "UK & Ireland all-weather",
   "min_odds": "over 5/1",
@@ -22,6 +23,15 @@
    "5": 2,
    "7": 1
   }
+ },
+ "ledger": {
+  "settled": 3,
+  "wins": 1,
+  "pending": 0,
+  "staked": 3.0,
+  "returned": 8.5,
+  "pnl": 5.5,
+  "roi": 183.3
  },
  "races": [
   {
@@ -130,14 +140,5 @@
     }
    ]
   }
- ],
- "ledger": {
-  "settled": 3,
-  "wins": 1,
-  "pending": 0,
-  "staked": 3.0,
-  "returned": 8.5,
-  "pnl": 5.5,
-  "roi": 183.3
- }
+ ]
 }
