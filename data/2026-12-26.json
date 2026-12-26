@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-26",
- "generated": "2026-12-26T07:10:24+00:00",
+ "generated": "2026-12-26T13:02:38+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -45,7 +45,7 @@
    "class": "4",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 8,
+   "runners_total": 7,
    "settled": false,
    "runners": [
     {
@@ -76,7 +76,8 @@
       "runners": 9,
       "result": "7th",
       "comment": "Pressed leader, pushed along over 1f out, faded final 110yds"
-     }
+     },
+     "morning_odds": "12/1"
     }
    ]
   },
@@ -121,7 +122,8 @@
       "runners": 10,
       "result": "3rd",
       "comment": "Led, driven over 1f out, headed inside final furlong, no extra towards finish"
-     }
+     },
+     "morning_odds": "6/1"
     }
    ]
   },
@@ -166,7 +168,8 @@
       "runners": 7,
       "result": "7th",
       "comment": "Ridden away from stalls, soon racing keenly in close third, pushed along over 2f out, weakened inside final furlong"
-     }
+     },
+     "morning_odds": "33/1"
     }
    ]
   }
