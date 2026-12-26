@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-26",
- "generated": "2026-12-26T13:02:38+00:00",
+ "generated": "2026-12-26T13:32:41+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 3,
   "meetings": 2,
   "winners": 0,
-  "settled": 0,
+  "settled": 1,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,13 +26,13 @@
   }
  },
  "ledger": {
-  "settled": 0,
+  "settled": 1,
   "wins": 0,
-  "pending": 3,
-  "staked": 0.0,
+  "pending": 2,
+  "staked": 1.0,
   "returned": 0.0,
-  "pnl": 0.0,
-  "roi": 0.0
+  "pnl": -1.0,
+  "roi": -100.0
  },
  "races": [
   {
@@ -46,7 +46,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 7,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Cayman Tai",
@@ -60,8 +60,8 @@
      "days": 14,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-12",
       "days": 14,

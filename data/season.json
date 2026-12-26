@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-26T07:10:25+00:00",
+ "generated": "2026-12-26T13:32:42+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2026-12-26"
@@ -14,27 +14,27 @@
  },
  "counts": {
   "qualifiers": 1157,
-  "settled": 1154,
-  "pending": 3,
+  "settled": 1155,
+  "pending": 2,
   "active_days": 223,
   "races": 858
  },
  "level": {
-  "bets": 1154,
+  "bets": 1155,
   "wins": 66,
   "places": 259,
   "win_rate": 5.7,
   "place_rate": 22.4,
-  "staked": 1154,
+  "staked": 1155,
   "returned": 740.5,
-  "profit": -413.5,
-  "roi": -35.8
+  "profit": -414.5,
+  "roi": -35.9
  },
  "equity": {
-  "final": -413.5,
+  "final": -414.5,
   "peak": 0.0,
-  "low": -413.5,
-  "max_drawdown": 413.5
+  "low": -414.5,
+  "max_drawdown": 414.5
  },
  "monthly": [
   {
@@ -171,15 +171,15 @@
   },
   {
    "month": "2026-12",
-   "bets": 178,
+   "bets": 179,
    "wins": 12,
    "places": 40,
    "win_rate": 6.7,
-   "place_rate": 22.5,
-   "staked": 178,
+   "place_rate": 22.3,
+   "staked": 179,
    "returned": 119.5,
-   "profit": -58.5,
-   "roi": -32.9
+   "profit": -59.5,
+   "roi": -33.2
   }
  ],
  "by_course": [
@@ -233,15 +233,15 @@
   },
   {
    "course": "Lingfield",
-   "bets": 115,
+   "bets": 116,
    "wins": 8,
    "places": 36,
-   "win_rate": 7.0,
-   "place_rate": 31.3,
-   "staked": 115,
+   "win_rate": 6.9,
+   "place_rate": 31.0,
+   "staked": 116,
    "returned": 90.0,
-   "profit": -25.0,
-   "roi": -21.7
+   "profit": -26.0,
+   "roi": -22.4
   },
   {
    "course": "Kempton",
@@ -319,15 +319,15 @@
   },
   {
    "claim": 7,
-   "bets": 373,
+   "bets": 374,
    "wins": 18,
    "places": 71,
    "win_rate": 4.8,
    "place_rate": 19.0,
-   "staked": 373,
+   "staked": 374,
    "returned": 204.5,
-   "profit": -168.5,
-   "roi": -45.2
+   "profit": -169.5,
+   "roi": -45.3
   },
   {
    "claim": 10,
@@ -1809,7 +1809,7 @@
   ],
   [
    "2026-12-26",
-   -413.5
+   -414.5
   ]
  ]
 }
