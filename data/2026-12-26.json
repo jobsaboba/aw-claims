@@ -1,0 +1,174 @@
+{
+ "app": "aw-claims",
+ "date": "2026-12-26",
+ "generated": "2026-12-26T07:10:24+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": true,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 3,
+  "races": 3,
+  "meetings": 2,
+  "winners": 0,
+  "settled": 0,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 1,
+   "5": 1,
+   "7": 1
+  }
+ },
+ "ledger": {
+  "settled": 0,
+  "wins": 0,
+  "pending": 3,
+  "staked": 0.0,
+  "returned": 0.0,
+  "pnl": 0.0,
+  "roi": 0.0
+ },
+ "races": [
+  {
+   "race_id": 955247,
+   "time": "13:25",
+   "meeting": "Lingfield",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "5f 6y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Cayman Tai",
+     "trainer": "R Hannon",
+     "jockey": "Ben Pollard",
+     "claim": 7,
+     "odds": "12/1",
+     "dec": 13.0,
+     "cloth": 6,
+     "form": "315117",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-12",
+      "days": 14,
+      "meeting": "Newcastle",
+      "time": "18:15",
+      "distance": "5f",
+      "race": "Midnite Built Different Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "8/1",
+      "pos": 7,
+      "runners": 9,
+      "result": "7th",
+      "comment": "Pressed leader, pushed along over 1f out, faded final 110yds"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 955232,
+   "time": "15:29",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "distance": "5f 21y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Level Up",
+     "trainer": "P D Evans",
+     "jockey": "Alexandra Egan",
+     "claim": 5,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 4,
+     "form": "638673",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-17",
+      "days": 9,
+      "meeting": "Chelmsford City",
+      "time": "20:00",
+      "distance": "5f",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/2",
+      "pos": 3,
+      "runners": 10,
+      "result": "3rd",
+      "comment": "Led, driven over 1f out, headed inside final furlong, no extra towards finish"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 955236,
+   "time": "17:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite A Next Generation Betting App Handicap",
+   "distance": "1m 1f 104y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 12,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Port Noir",
+     "trainer": "R Stephens",
+     "jockey": "Rose Dawes",
+     "claim": 3,
+     "odds": "33/1",
+     "dec": 34.0,
+     "cloth": 11,
+     "form": "080077",
+     "days": 14,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-12",
+      "days": 14,
+      "meeting": "Wolverhampton",
+      "time": "16:00",
+      "distance": "1m 1f 104y",
+      "race": "Midnite It's Actually Pretty Good Handicap (Div 2)",
+      "class": "6",
+      "going": "Standard",
+      "odds": "50/1",
+      "pos": 7,
+      "runners": 7,
+      "result": "7th",
+      "comment": "Ridden away from stalls, soon racing keenly in close third, pushed along over 2f out, weakened inside final furlong"
+     }
+    }
+   ]
+  }
+ ]
+}
