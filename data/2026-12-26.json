@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-26",
- "generated": "2026-12-26T15:32:58+00:00",
+ "generated": "2026-12-26T16:03:00+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 3,
   "meetings": 2,
   "winners": 0,
-  "settled": 1,
+  "settled": 2,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 1,
+  "settled": 2,
   "wins": 0,
-  "pending": 2,
-  "staked": 1.0,
+  "pending": 1,
+  "staked": 2.0,
   "returned": 0.0,
-  "pnl": -1.0,
+  "pnl": -2.0,
   "roi": -100.0
  },
  "races": [
@@ -92,7 +92,7 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Level Up",
@@ -106,8 +106,8 @@
      "days": 9,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-17",
       "days": 9,
