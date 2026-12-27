@@ -1,0 +1,82 @@
+{
+ "app": "aw-claims",
+ "date": "2026-12-27",
+ "generated": "2026-12-27T07:10:17+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": true,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 0,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 1
+  }
+ },
+ "ledger": {
+  "settled": 0,
+  "wins": 0,
+  "pending": 1,
+  "staked": 0.0,
+  "returned": 0.0,
+  "pnl": 0.0,
+  "roi": 0.0
+ },
+ "races": [
+  {
+   "race_id": 955302,
+   "time": "17:15",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "1m 1f 104y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 11,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Viking Glory",
+     "trainer": "Dr R Newland",
+     "jockey": "Lloyd Applegate",
+     "claim": 7,
+     "odds": "20/1",
+     "dec": 21.0,
+     "cloth": 10,
+     "form": "471405",
+     "days": 12,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-15",
+      "days": 12,
+      "meeting": "Wolverhampton",
+      "time": "16:30",
+      "distance": "1m 142y",
+      "race": "AWC Apprentice Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "22/1",
+      "pos": 5,
+      "runners": 7,
+      "result": "5th",
+      "comment": "Chased leader, ridden and every chance over 1f out, weakened well inside final furlong"
+     }
+    }
+   ]
+  }
+ ]
+}
