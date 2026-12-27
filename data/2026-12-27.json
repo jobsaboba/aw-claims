@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-27",
- "generated": "2026-12-27T07:10:17+00:00",
+ "generated": "2026-12-27T13:02:09+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -74,7 +74,8 @@
       "runners": 7,
       "result": "5th",
       "comment": "Chased leader, ridden and every chance over 1f out, weakened well inside final furlong"
-     }
+     },
+     "morning_odds": "20/1"
     }
    ]
   }
