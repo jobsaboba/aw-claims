@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-27T07:10:17+00:00",
+ "generated": "2026-12-27T17:32:19+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2026-12-27"
@@ -14,27 +14,27 @@
  },
  "counts": {
   "qualifiers": 1158,
-  "settled": 1157,
-  "pending": 1,
+  "settled": 1158,
+  "pending": 0,
   "active_days": 224,
   "races": 859
  },
  "level": {
-  "bets": 1157,
+  "bets": 1158,
   "wins": 66,
   "places": 259,
   "win_rate": 5.7,
   "place_rate": 22.4,
-  "staked": 1157,
+  "staked": 1158,
   "returned": 740.5,
-  "profit": -416.5,
-  "roi": -36.0
+  "profit": -417.5,
+  "roi": -36.1
  },
  "equity": {
-  "final": -416.5,
+  "final": -417.5,
   "peak": 0.0,
-  "low": -416.5,
-  "max_drawdown": 416.5
+  "low": -417.5,
+  "max_drawdown": 417.5
  },
  "monthly": [
   {
@@ -171,15 +171,15 @@
   },
   {
    "month": "2026-12",
-   "bets": 181,
+   "bets": 182,
    "wins": 12,
    "places": 40,
    "win_rate": 6.6,
-   "place_rate": 22.1,
-   "staked": 181,
+   "place_rate": 22.0,
+   "staked": 182,
    "returned": 119.5,
-   "profit": -61.5,
-   "roi": -34.0
+   "profit": -62.5,
+   "roi": -34.3
   }
  ],
  "by_course": [
@@ -197,15 +197,15 @@
   },
   {
    "course": "Wolverhampton",
-   "bets": 263,
+   "bets": 264,
    "wins": 15,
    "places": 65,
    "win_rate": 5.7,
-   "place_rate": 24.7,
-   "staked": 263,
+   "place_rate": 24.6,
+   "staked": 264,
    "returned": 161.0,
-   "profit": -102.0,
-   "roi": -38.8
+   "profit": -103.0,
+   "roi": -39.0
   },
   {
    "course": "Newcastle",
@@ -319,15 +319,15 @@
   },
   {
    "claim": 7,
-   "bets": 374,
+   "bets": 375,
    "wins": 18,
    "places": 71,
    "win_rate": 4.8,
-   "place_rate": 19.0,
-   "staked": 374,
+   "place_rate": 18.9,
+   "staked": 375,
    "returned": 204.5,
-   "profit": -169.5,
-   "roi": -45.3
+   "profit": -170.5,
+   "roi": -45.5
   },
   {
    "claim": 10,
@@ -1813,7 +1813,7 @@
   ],
   [
    "2026-12-27",
-   -416.5
+   -417.5
   ]
  ]
 }

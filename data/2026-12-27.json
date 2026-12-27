@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-27",
- "generated": "2026-12-27T13:02:09+00:00",
+ "generated": "2026-12-27T17:32:19+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,20 +17,20 @@
   "races": 1,
   "meetings": 1,
   "winners": 0,
-  "settled": 0,
+  "settled": 1,
   "doubtful": 0,
   "by_claim": {
    "7": 1
   }
  },
  "ledger": {
-  "settled": 0,
+  "settled": 1,
   "wins": 0,
-  "pending": 1,
-  "staked": 0.0,
+  "pending": 0,
+  "staked": 1.0,
   "returned": 0.0,
-  "pnl": 0.0,
-  "roi": 0.0
+  "pnl": -1.0,
+  "roi": -100.0
  },
  "races": [
   {
@@ -44,22 +44,22 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Viking Glory",
      "trainer": "Dr R Newland",
      "jockey": "Lloyd Applegate",
      "claim": 7,
-     "odds": "20/1",
-     "dec": 21.0,
+     "odds": "80/1",
+     "dec": 81.0,
      "cloth": 10,
      "form": "471405",
      "days": 12,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-15",
       "days": 12,
