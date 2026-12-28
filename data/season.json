@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-28T14:31:46+00:00",
+ "generated": "2026-12-28T15:32:03+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2026-12-28"
@@ -14,27 +14,27 @@
  },
  "counts": {
   "qualifiers": 1162,
-  "settled": 1160,
-  "pending": 2,
+  "settled": 1161,
+  "pending": 1,
   "active_days": 225,
   "races": 863
  },
  "level": {
-  "bets": 1160,
+  "bets": 1161,
   "wins": 66,
   "places": 260,
   "win_rate": 5.7,
   "place_rate": 22.4,
-  "staked": 1160,
+  "staked": 1161,
   "returned": 740.5,
-  "profit": -419.5,
+  "profit": -420.5,
   "roi": -36.2
  },
  "equity": {
-  "final": -419.5,
+  "final": -420.5,
   "peak": 0.0,
-  "low": -419.5,
-  "max_drawdown": 419.5
+  "low": -420.5,
+  "max_drawdown": 420.5
  },
  "monthly": [
   {
@@ -171,15 +171,15 @@
   },
   {
    "month": "2026-12",
-   "bets": 184,
+   "bets": 185,
    "wins": 12,
    "places": 41,
    "win_rate": 6.5,
-   "place_rate": 22.3,
-   "staked": 184,
+   "place_rate": 22.2,
+   "staked": 185,
    "returned": 119.5,
-   "profit": -64.5,
-   "roi": -35.1
+   "profit": -65.5,
+   "roi": -35.4
   }
  ],
  "by_course": [
@@ -221,15 +221,15 @@
   },
   {
    "course": "Southwell",
-   "bets": 175,
+   "bets": 176,
    "wins": 9,
    "places": 27,
    "win_rate": 5.1,
-   "place_rate": 15.4,
-   "staked": 175,
+   "place_rate": 15.3,
+   "staked": 176,
    "returned": 106.0,
-   "profit": -69.0,
-   "roi": -39.4
+   "profit": -70.0,
+   "roi": -39.8
   },
   {
    "course": "Lingfield",
@@ -307,15 +307,15 @@
   },
   {
    "claim": 5,
-   "bets": 477,
+   "bets": 478,
    "wins": 28,
    "places": 127,
    "win_rate": 5.9,
    "place_rate": 26.6,
-   "staked": 477,
+   "staked": 478,
    "returned": 287.0,
-   "profit": -190.0,
-   "roi": -39.8
+   "profit": -191.0,
+   "roi": -40.0
   },
   {
    "claim": 7,
@@ -1817,7 +1817,7 @@
   ],
   [
    "2026-12-28",
-   -419.5
+   -420.5
   ]
  ]
 }
