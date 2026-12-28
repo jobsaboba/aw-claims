@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-28T14:01:49+00:00",
+ "generated": "2026-12-28T14:31:46+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2026-12-28"
@@ -14,27 +14,27 @@
  },
  "counts": {
   "qualifiers": 1162,
-  "settled": 1159,
-  "pending": 3,
+  "settled": 1160,
+  "pending": 2,
   "active_days": 225,
   "races": 863
  },
  "level": {
-  "bets": 1159,
+  "bets": 1160,
   "wins": 66,
-  "places": 259,
+  "places": 260,
   "win_rate": 5.7,
-  "place_rate": 22.3,
-  "staked": 1159,
+  "place_rate": 22.4,
+  "staked": 1160,
   "returned": 740.5,
-  "profit": -418.5,
-  "roi": -36.1
+  "profit": -419.5,
+  "roi": -36.2
  },
  "equity": {
-  "final": -418.5,
+  "final": -419.5,
   "peak": 0.0,
-  "low": -418.5,
-  "max_drawdown": 418.5
+  "low": -419.5,
+  "max_drawdown": 419.5
  },
  "monthly": [
   {
@@ -171,15 +171,15 @@
   },
   {
    "month": "2026-12",
-   "bets": 183,
+   "bets": 184,
    "wins": 12,
-   "places": 40,
-   "win_rate": 6.6,
-   "place_rate": 21.9,
-   "staked": 183,
+   "places": 41,
+   "win_rate": 6.5,
+   "place_rate": 22.3,
+   "staked": 184,
    "returned": 119.5,
-   "profit": -63.5,
-   "roi": -34.7
+   "profit": -64.5,
+   "roi": -35.1
   }
  ],
  "by_course": [
@@ -221,15 +221,15 @@
   },
   {
    "course": "Southwell",
-   "bets": 174,
+   "bets": 175,
    "wins": 9,
-   "places": 26,
-   "win_rate": 5.2,
-   "place_rate": 14.9,
-   "staked": 174,
+   "places": 27,
+   "win_rate": 5.1,
+   "place_rate": 15.4,
+   "staked": 175,
    "returned": 106.0,
-   "profit": -68.0,
-   "roi": -39.1
+   "profit": -69.0,
+   "roi": -39.4
   },
   {
    "course": "Lingfield",
@@ -283,15 +283,15 @@
   },
   {
    "claim": 3,
-   "bets": 242,
+   "bets": 243,
    "wins": 15,
-   "places": 45,
+   "places": 46,
    "win_rate": 6.2,
-   "place_rate": 18.6,
-   "staked": 242,
+   "place_rate": 18.9,
+   "staked": 243,
    "returned": 201.0,
-   "profit": -41.0,
-   "roi": -16.9
+   "profit": -42.0,
+   "roi": -17.3
   },
   {
    "claim": 4,
@@ -1817,7 +1817,7 @@
   ],
   [
    "2026-12-28",
-   -418.5
+   -419.5
   ]
  ]
 }
