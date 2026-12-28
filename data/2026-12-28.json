@@ -1,0 +1,219 @@
+{
+ "app": "aw-claims",
+ "date": "2026-12-28",
+ "generated": "2026-12-28T07:10:15+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": true,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 4,
+  "races": 4,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 0,
+  "doubtful": 0,
+  "by_claim": {
+   "3": 2,
+   "5": 1,
+   "7": 1
+  }
+ },
+ "ledger": {
+  "settled": 0,
+  "wins": 0,
+  "pending": 4,
+  "staked": 0.0,
+  "returned": 0.0,
+  "pnl": 0.0,
+  "roi": 0.0
+ },
+ "races": [
+  {
+   "race_id": 955860,
+   "time": "13:38",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "1m 3f 23y",
+   "class": "6",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Saahir",
+     "trainer": "Gihan Arnolda",
+     "jockey": "Oliver Hoodless",
+     "claim": 7,
+     "odds": "10/1",
+     "dec": 11.0,
+     "cloth": 7,
+     "form": "500217",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 10,
+      "meeting": "Newcastle",
+      "time": "15:20",
+      "distance": "1m 2f 42y",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "15/8",
+      "pos": 7,
+      "runners": 12,
+      "result": "7th",
+      "comment": "Tracked leaders, pushed along 2f out, weakened 1f out"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 955407,
+   "time": "14:15",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "Make The Move To Midnite Handicap",
+   "distance": "4f 214y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 7,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Tees Spirit",
+     "trainer": "Adrian Nicholls",
+     "jockey": "Jack Nicholls",
+     "claim": 3,
+     "odds": "6/1",
+     "dec": 7.0,
+     "cloth": 5,
+     "form": "900310",
+     "days": 10,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-18",
+      "days": 10,
+      "meeting": "Newcastle",
+      "time": "19:30",
+      "distance": "5f",
+      "race": "Midnite It's Actually Pretty Good Handicap",
+      "class": "4",
+      "going": "Standard",
+      "odds": "9/1",
+      "pos": 10,
+      "runners": 13,
+      "result": "10th",
+      "comment": "Raced near side, chased leaders, pushed along under 2f out, weakened final 110yds"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 955409,
+   "time": "15:25",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "AWC Season 14 Novice Stakes (GBB Race)",
+   "distance": "1m 13y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 9,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Mohave Desert",
+     "trainer": "I Furtado",
+     "jockey": "Elle-May Croot",
+     "claim": 5,
+     "odds": "50/1",
+     "dec": 51.0,
+     "cloth": 4,
+     "form": "65",
+     "days": 6,
+     "runs_window": 2,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-22",
+      "days": 6,
+      "meeting": "Wolverhampton",
+      "time": "16:30",
+      "distance": "1m 1f 104y",
+      "race": "Midnite A Next Generation Betting App Novice Stakes (GBB Race)",
+      "class": "3",
+      "going": "Standard",
+      "odds": "80/1",
+      "pos": 5,
+      "runners": 9,
+      "result": "5th",
+      "comment": "In touch, ridden over 2f out, no extra and lost fourth well inside final furlong"
+     }
+    }
+   ]
+  },
+  {
+   "race_id": 955410,
+   "time": "16:00",
+   "meeting": "Southwell",
+   "country": "ENG",
+   "name": "AW Trials Day At Newcastle 13th Feb Fillies' Restricted Novice Stakes (GBB Race)",
+   "distance": "7f 14y",
+   "class": "4",
+   "age": "2YO only",
+   "going": "Standard",
+   "runners_total": 13,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "East Mouse",
+     "trainer": "J Channon",
+     "jockey": "Rose Dawes",
+     "claim": 3,
+     "odds": "66/1",
+     "dec": 67.0,
+     "cloth": 7,
+     "form": "88",
+     "days": 8,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-20",
+      "days": 8,
+      "meeting": "Lingfield",
+      "time": "13:03",
+      "distance": "7f 1y",
+      "race": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "class": "3",
+      "going": "Standard",
+      "odds": "150/1",
+      "pos": 8,
+      "runners": 9,
+      "result": "8th",
+      "comment": "Raced in rear throughout, never on terms"
+     }
+    }
+   ]
+  }
+ ]
+}
