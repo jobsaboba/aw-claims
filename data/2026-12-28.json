@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-28",
- "generated": "2026-12-28T16:01:42+00:00",
+ "generated": "2026-12-28T16:32:07+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 4,
   "meetings": 1,
   "winners": 0,
-  "settled": 3,
+  "settled": 4,
   "doubtful": 0,
   "by_claim": {
    "3": 2,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 3,
+  "settled": 4,
   "wins": 0,
-  "pending": 1,
-  "staked": 3.0,
+  "pending": 0,
+  "staked": 4.0,
   "returned": 0.0,
-  "pnl": -3.0,
+  "pnl": -4.0,
   "roi": -100.0
  },
  "races": [
@@ -184,7 +184,7 @@
    "age": "2YO only",
    "going": "Standard",
    "runners_total": 12,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "East Mouse",
@@ -198,8 +198,8 @@
      "days": 8,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 10,
+     "result": "10th",
      "last_run": {
       "date": "2026-12-20",
       "days": 8,
