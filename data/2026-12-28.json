@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-28",
- "generated": "2026-12-28T15:32:02+00:00",
+ "generated": "2026-12-28T16:01:42+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -191,8 +191,8 @@
      "trainer": "J Channon",
      "jockey": "Rose Dawes",
      "claim": 3,
-     "odds": "66/1",
-     "dec": 67.0,
+     "odds": "250/1",
+     "dec": 251.0,
      "cloth": 7,
      "form": "88",
      "days": 8,
