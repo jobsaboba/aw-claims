@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-28",
- "generated": "2026-12-28T13:01:51+00:00",
+ "generated": "2026-12-28T14:01:49+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 4,
   "meetings": 1,
   "winners": 0,
-  "settled": 0,
+  "settled": 1,
   "doubtful": 0,
   "by_claim": {
    "3": 2,
@@ -26,13 +26,13 @@
   }
  },
  "ledger": {
-  "settled": 0,
+  "settled": 1,
   "wins": 0,
-  "pending": 4,
-  "staked": 0.0,
+  "pending": 3,
+  "staked": 1.0,
   "returned": 0.0,
-  "pnl": 0.0,
-  "roi": 0.0
+  "pnl": -1.0,
+  "roi": -100.0
  },
  "races": [
   {
@@ -46,22 +46,22 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Saahir",
      "trainer": "Gihan Arnolda",
      "jockey": "Oliver Hoodless",
      "claim": 7,
-     "odds": "10/1",
-     "dec": 11.0,
+     "odds": "22/1",
+     "dec": 23.0,
      "cloth": 7,
      "form": "500217",
      "days": 10,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 9,
+     "result": "9th",
      "last_run": {
       "date": "2026-12-18",
       "days": 10,
