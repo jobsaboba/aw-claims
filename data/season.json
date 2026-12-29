@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-29T07:10:14+00:00",
+ "generated": "2026-12-29T21:01:45+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2026-12-29"
@@ -14,24 +14,24 @@
  },
  "counts": {
   "qualifiers": 1163,
-  "settled": 1162,
-  "pending": 1,
+  "settled": 1163,
+  "pending": 0,
   "active_days": 226,
   "races": 864
  },
  "level": {
-  "bets": 1162,
-  "wins": 66,
-  "places": 260,
-  "win_rate": 5.7,
+  "bets": 1163,
+  "wins": 67,
+  "places": 261,
+  "win_rate": 5.8,
   "place_rate": 22.4,
-  "staked": 1162,
-  "returned": 740.5,
-  "profit": -421.5,
-  "roi": -36.3
+  "staked": 1163,
+  "returned": 744.83,
+  "profit": -418.17,
+  "roi": -36.0
  },
  "equity": {
-  "final": -421.5,
+  "final": -418.17,
   "peak": 0.0,
   "low": -421.5,
   "max_drawdown": 421.5
@@ -171,15 +171,15 @@
   },
   {
    "month": "2026-12",
-   "bets": 186,
-   "wins": 12,
-   "places": 41,
-   "win_rate": 6.5,
-   "place_rate": 22.0,
-   "staked": 186,
-   "returned": 119.5,
-   "profit": -66.5,
-   "roi": -35.8
+   "bets": 187,
+   "wins": 13,
+   "places": 42,
+   "win_rate": 7.0,
+   "place_rate": 22.5,
+   "staked": 187,
+   "returned": 123.83,
+   "profit": -63.17,
+   "roi": -33.8
   }
  ],
  "by_course": [
@@ -197,15 +197,15 @@
   },
   {
    "course": "Wolverhampton",
-   "bets": 264,
-   "wins": 15,
-   "places": 65,
-   "win_rate": 5.7,
-   "place_rate": 24.6,
-   "staked": 264,
-   "returned": 161.0,
-   "profit": -103.0,
-   "roi": -39.0
+   "bets": 265,
+   "wins": 16,
+   "places": 66,
+   "win_rate": 6.0,
+   "place_rate": 24.9,
+   "staked": 265,
+   "returned": 165.33,
+   "profit": -99.67,
+   "roi": -37.6
   },
   {
    "course": "Newcastle",
@@ -319,15 +319,15 @@
   },
   {
    "claim": 7,
-   "bets": 376,
-   "wins": 18,
-   "places": 71,
-   "win_rate": 4.8,
-   "place_rate": 18.9,
-   "staked": 376,
-   "returned": 204.5,
-   "profit": -171.5,
-   "roi": -45.6
+   "bets": 377,
+   "wins": 19,
+   "places": 72,
+   "win_rate": 5.0,
+   "place_rate": 19.1,
+   "staked": 377,
+   "returned": 208.83,
+   "profit": -168.17,
+   "roi": -44.6
   },
   {
    "claim": 10,
@@ -1821,7 +1821,7 @@
   ],
   [
    "2026-12-29",
-   -421.5
+   -418.17
   ]
  ]
 }
