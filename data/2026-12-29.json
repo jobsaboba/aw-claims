@@ -1,0 +1,82 @@
+{
+ "app": "aw-claims",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T07:10:14+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "frozen": true,
+ "rule": {
+  "scope": "UK & Ireland all-weather",
+  "min_odds": "over 5/1",
+  "min_dec": 6.0,
+  "min_days": 1,
+  "max_days": 14,
+  "claim_min": 1
+ },
+ "counts": {
+  "horses": 1,
+  "races": 1,
+  "meetings": 1,
+  "winners": 0,
+  "settled": 0,
+  "doubtful": 0,
+  "by_claim": {
+   "7": 1
+  }
+ },
+ "ledger": {
+  "settled": 0,
+  "wins": 0,
+  "pending": 1,
+  "staked": 0.0,
+  "returned": 0.0,
+  "pnl": 0.0,
+  "roi": 0.0
+ },
+ "races": [
+  {
+   "race_id": 955500,
+   "time": "20:30",
+   "meeting": "Wolverhampton",
+   "country": "ENG",
+   "name": "Midnite: Built For 2026 Not 2006 Handicap",
+   "distance": "1m 1f 104y",
+   "class": "5",
+   "age": "3YO plus",
+   "going": "Standard",
+   "runners_total": 8,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Serious Look",
+     "trainer": "T Faulkner",
+     "jockey": "Zoe Lewis",
+     "claim": 7,
+     "odds": "14/1",
+     "dec": 15.0,
+     "cloth": 5,
+     "form": "587246",
+     "days": 2,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-27",
+      "days": 2,
+      "meeting": "Wolverhampton",
+      "time": "17:15",
+      "distance": "1m 1f 104y",
+      "race": "Make The Move To Midnite Handicap",
+      "class": "5",
+      "going": "Standard",
+      "odds": "11/1",
+      "pos": 6,
+      "runners": 11,
+      "result": "6th",
+      "comment": "Midfield, ridden over 2f, kept on well inside final furlong, never on terms to challenge"
+     }
+    }
+   ]
+  }
+ ]
+}
