@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-29",
- "generated": "2026-12-29T13:02:20+00:00",
+ "generated": "2026-12-29T20:32:17+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -51,8 +51,8 @@
      "trainer": "T Faulkner",
      "jockey": "Zoe Lewis",
      "claim": 7,
-     "odds": "14/1",
-     "dec": 15.0,
+     "odds": "10/3",
+     "dec": 4.333,
      "cloth": 5,
      "form": "587246",
      "days": 2,
