@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-29",
- "generated": "2026-12-29T07:10:14+00:00",
+ "generated": "2026-12-29T13:02:20+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -43,7 +43,7 @@
    "class": "5",
    "age": "3YO plus",
    "going": "Standard",
-   "runners_total": 8,
+   "runners_total": 7,
    "settled": false,
    "runners": [
     {
@@ -74,7 +74,8 @@
       "runners": 11,
       "result": "6th",
       "comment": "Midfield, ridden over 2f, kept on well inside final furlong, never on terms to challenge"
-     }
+     },
+     "morning_odds": "14/1"
     }
    ]
   }
