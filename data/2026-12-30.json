@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-30",
- "generated": "2026-12-30T07:10:11+00:00",
+ "generated": "2026-12-30T13:01:17+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -76,7 +76,8 @@
       "runners": 12,
       "result": "11th",
       "comment": "Mid-division, weakened over 1f out"
-     }
+     },
+     "morning_odds": "14/1"
     }
    ]
   },
@@ -121,7 +122,8 @@
       "runners": 7,
       "result": "2nd",
       "comment": "Mounted in chute, went to post early, tracked leaders, pushed along 2f out, went second 1f out, pressed leader inside final furlong, stayed on and just denied towards finish"
-     }
+     },
+     "morning_odds": "11/2"
     }
    ]
   },
@@ -166,7 +168,8 @@
       "runners": 13,
       "result": "4th",
       "comment": "Mid-division, pushed along 2f out and closed, disputed second 1f out, one pace final 110yds"
-     }
+     },
+     "morning_odds": "8/1"
     }
    ]
   }
