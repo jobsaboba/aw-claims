@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-30",
- "generated": "2026-12-30T18:31:24+00:00",
+ "generated": "2026-12-30T19:01:19+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 3,
   "meetings": 1,
   "winners": 0,
-  "settled": 1,
+  "settled": 2,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 1,
+  "settled": 2,
   "wins": 0,
-  "pending": 2,
-  "staked": 1.0,
+  "pending": 1,
+  "staked": 2.0,
   "returned": 0.0,
-  "pnl": -1.0,
+  "pnl": -2.0,
   "roi": -100.0
  },
  "races": [
@@ -92,22 +92,22 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 13,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Mythical Phoenix",
      "trainer": "Miss J A Camacho",
      "jockey": "Tom Kiely-Marshall",
      "claim": 3,
-     "odds": "11/2",
-     "dec": 6.5,
+     "odds": "5/1",
+     "dec": 6.0,
      "cloth": 1,
      "form": "586212",
      "days": 12,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 2,
+     "result": "2nd",
      "last_run": {
       "date": "2026-12-18",
       "days": 12,
