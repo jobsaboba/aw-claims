@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2026-12-31",
- "generated": "2026-12-31T13:01:29+00:00",
+ "generated": "2026-12-31T15:01:36+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 2,
   "meetings": 1,
   "winners": 0,
-  "settled": 0,
+  "settled": 1,
   "doubtful": 0,
   "by_claim": {
    "5": 1,
@@ -25,13 +25,13 @@
   }
  },
  "ledger": {
-  "settled": 0,
+  "settled": 1,
   "wins": 0,
-  "pending": 2,
-  "staked": 0.0,
+  "pending": 1,
+  "staked": 1.0,
   "returned": 0.0,
-  "pnl": 0.0,
-  "roi": 0.0
+  "pnl": -1.0,
+  "roi": -100.0
  },
  "races": [
   {
@@ -45,22 +45,22 @@
    "age": "3YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Giorgio M",
      "trainer": "D M Loughnane",
      "jockey": "Hope Regan",
      "claim": 7,
-     "odds": "6/1",
-     "dec": 7.0,
+     "odds": "16/1",
+     "dec": 17.0,
      "cloth": 6,
      "form": "911222",
      "days": 9,
      "runs_window": 2,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 4,
+     "result": "4th",
      "last_run": {
       "date": "2026-12-22",
       "days": 9,
