@@ -1,9 +1,9 @@
 {
  "app": "aw-claims",
- "generated": "2026-12-30T19:31:34+00:00",
+ "generated": "2026-12-31T07:10:11+00:00",
  "period": {
   "first": "2026-01-01",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "rule": {
   "scope": "UK & Ireland all-weather",
@@ -13,11 +13,11 @@
   "claim_min": 1
  },
  "counts": {
-  "qualifiers": 1166,
+  "qualifiers": 1168,
   "settled": 1166,
-  "pending": 0,
-  "active_days": 227,
-  "races": 867
+  "pending": 2,
+  "active_days": 228,
+  "races": 869
  },
  "level": {
   "bets": 1166,
@@ -1825,6 +1825,10 @@
   ],
   [
    "2026-12-30",
+   -408.17
+  ],
+  [
+   "2026-12-31",
    -408.17
   ]
  ]
