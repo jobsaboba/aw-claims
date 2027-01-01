@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T16:02:07+00:00",
+ "generated": "2027-01-01T16:32:29+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -16,8 +16,8 @@
   "horses": 6,
   "races": 5,
   "meetings": 2,
-  "winners": 0,
-  "settled": 3,
+  "winners": 1,
+  "settled": 4,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,13 +26,13 @@
   }
  },
  "ledger": {
-  "settled": 3,
-  "wins": 0,
-  "pending": 3,
-  "staked": 3.0,
-  "returned": 0.0,
-  "pnl": -3.0,
-  "roi": -100.0
+  "settled": 4,
+  "wins": 1,
+  "pending": 2,
+  "staked": 4.0,
+  "returned": 8.5,
+  "pnl": 4.5,
+  "roi": 112.5
  },
  "races": [
   {
@@ -184,7 +184,7 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 9,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Francesi",
@@ -198,8 +198,8 @@
      "days": 5,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 1,
+     "result": "1st",
      "last_run": {
       "date": "2026-12-27",
       "days": 5,
