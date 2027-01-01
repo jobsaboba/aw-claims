@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T15:02:03+00:00",
+ "generated": "2027-01-01T15:32:11+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -145,8 +145,8 @@
      "trainer": "J S Goldie",
      "jockey": "Lauren Young",
      "claim": 5,
-     "odds": "10/1",
-     "dec": 11.0,
+     "odds": "5/1",
+     "dec": 6.0,
      "cloth": 9,
      "form": "233434-",
      "days": 14,
