@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2027-01-01T16:32:30+00:00",
+ "generated": "2027-01-01T17:32:48+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2027-01-01"
@@ -14,24 +14,24 @@
  },
  "counts": {
   "qualifiers": 1174,
-  "settled": 1172,
-  "pending": 2,
+  "settled": 1174,
+  "pending": 0,
   "active_days": 229,
   "races": 874
  },
  "level": {
-  "bets": 1172,
+  "bets": 1174,
   "wins": 69,
-  "places": 264,
+  "places": 265,
   "win_rate": 5.9,
-  "place_rate": 22.5,
-  "staked": 1172,
+  "place_rate": 22.6,
+  "staked": 1174,
   "returned": 766.33,
-  "profit": -405.67,
-  "roi": -34.6
+  "profit": -407.67,
+  "roi": -34.7
  },
  "equity": {
-  "final": -405.67,
+  "final": -407.67,
   "peak": 0.0,
   "low": -421.5,
   "max_drawdown": 421.5
@@ -183,15 +183,15 @@
   },
   {
    "month": "2027-01",
-   "bets": 4,
+   "bets": 6,
    "wins": 1,
-   "places": 1,
-   "win_rate": 25.0,
-   "place_rate": 25.0,
-   "staked": 4,
+   "places": 2,
+   "win_rate": 16.7,
+   "place_rate": 33.3,
+   "staked": 6,
    "returned": 8.5,
-   "profit": 4.5,
-   "roi": 112.5
+   "profit": 2.5,
+   "roi": 41.7
   }
  ],
  "by_course": [
@@ -221,15 +221,15 @@
   },
   {
    "course": "Newcastle",
-   "bets": 190,
+   "bets": 192,
    "wins": 13,
-   "places": 52,
+   "places": 53,
    "win_rate": 6.8,
-   "place_rate": 27.4,
-   "staked": 190,
+   "place_rate": 27.6,
+   "staked": 192,
    "returned": 151.0,
-   "profit": -39.0,
-   "roi": -20.5
+   "profit": -41.0,
+   "roi": -21.4
   },
   {
    "course": "Southwell",
@@ -295,15 +295,15 @@
   },
   {
    "claim": 3,
-   "bets": 245,
+   "bets": 246,
    "wins": 15,
-   "places": 47,
+   "places": 48,
    "win_rate": 6.1,
-   "place_rate": 19.2,
-   "staked": 245,
+   "place_rate": 19.5,
+   "staked": 246,
    "returned": 201.0,
-   "profit": -44.0,
-   "roi": -18.0
+   "profit": -45.0,
+   "roi": -18.3
   },
   {
    "claim": 4,
@@ -331,15 +331,15 @@
   },
   {
    "claim": 7,
-   "bets": 381,
+   "bets": 382,
    "wins": 20,
    "places": 73,
    "win_rate": 5.2,
-   "place_rate": 19.2,
-   "staked": 381,
+   "place_rate": 19.1,
+   "staked": 382,
    "returned": 217.33,
-   "profit": -163.67,
-   "roi": -43.0
+   "profit": -164.67,
+   "roi": -43.1
   },
   {
    "claim": 10,
@@ -1845,7 +1845,7 @@
   ],
   [
    "2027-01-01",
-   -405.67
+   -407.67
   ]
  ]
 }

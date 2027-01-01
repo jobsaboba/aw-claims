@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T17:02:09+00:00",
+ "generated": "2027-01-01T17:32:48+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 5,
   "meetings": 2,
   "winners": 1,
-  "settled": 4,
+  "settled": 6,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,13 +26,13 @@
   }
  },
  "ledger": {
-  "settled": 4,
+  "settled": 6,
   "wins": 1,
-  "pending": 2,
-  "staked": 4.0,
+  "pending": 0,
+  "staked": 6.0,
   "returned": 8.5,
-  "pnl": 4.5,
-  "roi": 112.5
+  "pnl": 2.5,
+  "roi": 41.7
  },
  "races": [
   {
@@ -230,7 +230,7 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 8,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Water Of Leith",
@@ -244,8 +244,8 @@
      "days": 13,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-19",
       "days": 13,
@@ -275,8 +275,8 @@
      "days": 13,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 6,
+     "result": "6th",
      "last_run": {
       "date": "2026-12-19",
       "days": 13,
