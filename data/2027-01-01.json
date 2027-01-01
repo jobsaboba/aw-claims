@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T15:32:11+00:00",
+ "generated": "2027-01-01T16:02:07+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 5,
   "meetings": 2,
   "winners": 0,
-  "settled": 2,
+  "settled": 3,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 2,
+  "settled": 3,
   "wins": 0,
-  "pending": 4,
-  "staked": 2.0,
+  "pending": 3,
+  "staked": 3.0,
   "returned": 0.0,
-  "pnl": -2.0,
+  "pnl": -3.0,
   "roi": -100.0
  },
  "races": [
@@ -138,7 +138,7 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Ashen",
@@ -152,8 +152,8 @@
      "days": 14,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-18",
       "days": 14,
@@ -191,8 +191,8 @@
      "trainer": "A W Carroll",
      "jockey": "Darragh O'Sullivan",
      "claim": 7,
-     "odds": "20/1",
-     "dec": 21.0,
+     "odds": "15/2",
+     "dec": 8.5,
      "cloth": 1,
      "form": "743850",
      "days": 5,
