@@ -1,6 +1,6 @@
 {
  "app": "aw-claims",
- "generated": "2027-01-01T14:01:55+00:00",
+ "generated": "2027-01-01T15:02:03+00:00",
  "period": {
   "first": "2026-01-01",
   "last": "2027-01-01"
@@ -14,24 +14,24 @@
  },
  "counts": {
   "qualifiers": 1174,
-  "settled": 1169,
-  "pending": 5,
+  "settled": 1170,
+  "pending": 4,
   "active_days": 229,
   "races": 874
  },
  "level": {
-  "bets": 1169,
+  "bets": 1170,
   "wins": 68,
   "places": 263,
   "win_rate": 5.8,
   "place_rate": 22.5,
-  "staked": 1169,
+  "staked": 1170,
   "returned": 757.83,
-  "profit": -411.17,
+  "profit": -412.17,
   "roi": -35.2
  },
  "equity": {
-  "final": -411.17,
+  "final": -412.17,
   "peak": 0.0,
   "low": -421.5,
   "max_drawdown": 421.5
@@ -183,14 +183,14 @@
   },
   {
    "month": "2027-01",
-   "bets": 1,
+   "bets": 2,
    "wins": 0,
    "places": 0,
    "win_rate": 0.0,
    "place_rate": 0.0,
-   "staked": 1,
+   "staked": 2,
    "returned": 0,
-   "profit": -1,
+   "profit": -2,
    "roi": -100.0
   }
  ],
@@ -221,15 +221,15 @@
   },
   {
    "course": "Newcastle",
-   "bets": 187,
+   "bets": 188,
    "wins": 12,
    "places": 51,
    "win_rate": 6.4,
-   "place_rate": 27.3,
-   "staked": 187,
+   "place_rate": 27.1,
+   "staked": 188,
    "returned": 142.5,
-   "profit": -44.5,
-   "roi": -23.8
+   "profit": -45.5,
+   "roi": -24.2
   },
   {
    "course": "Southwell",
@@ -331,15 +331,15 @@
   },
   {
    "claim": 7,
-   "bets": 379,
+   "bets": 380,
    "wins": 19,
    "places": 72,
    "win_rate": 5.0,
-   "place_rate": 19.0,
-   "staked": 379,
+   "place_rate": 18.9,
+   "staked": 380,
    "returned": 208.83,
-   "profit": -170.17,
-   "roi": -44.9
+   "profit": -171.17,
+   "roi": -45.0
   },
   {
    "claim": 10,
@@ -1845,7 +1845,7 @@
   ],
   [
    "2027-01-01",
-   -411.17
+   -412.17
   ]
  ]
 }
