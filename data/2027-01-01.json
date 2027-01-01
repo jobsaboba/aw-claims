@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T13:01:55+00:00",
+ "generated": "2027-01-01T14:01:55+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 5,
   "meetings": 2,
   "winners": 0,
-  "settled": 0,
+  "settled": 1,
   "doubtful": 0,
   "by_claim": {
    "3": 1,
@@ -26,13 +26,13 @@
   }
  },
  "ledger": {
-  "settled": 0,
+  "settled": 1,
   "wins": 0,
-  "pending": 6,
-  "staked": 0.0,
+  "pending": 5,
+  "staked": 1.0,
   "returned": 0.0,
-  "pnl": 0.0,
-  "roi": 0.0
+  "pnl": -1.0,
+  "roi": -100.0
  },
  "races": [
   {
@@ -45,23 +45,23 @@
    "class": "4",
    "age": "4YO plus",
    "going": "Standard",
-   "runners_total": 8,
-   "settled": false,
+   "runners_total": 7,
+   "settled": true,
    "runners": [
     {
      "horse": "Sibling Rivelry",
      "trainer": "D M Simcock",
      "jockey": "Jack Dace",
      "claim": 5,
-     "odds": "8/1",
-     "dec": 9.0,
+     "odds": "11/2",
+     "dec": 6.5,
      "cloth": 2,
      "form": "221244-",
      "days": 10,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 5,
+     "result": "5th",
      "last_run": {
       "date": "2026-12-22",
       "days": 10,
