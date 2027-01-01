@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T16:32:29+00:00",
+ "generated": "2027-01-01T17:02:09+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -233,43 +233,12 @@
    "settled": false,
    "runners": [
     {
-     "horse": "Knicks",
-     "trainer": "M & D Easterby",
-     "jockey": "Finlay Bassett",
-     "claim": 7,
-     "odds": "7/1",
-     "dec": 8.0,
-     "cloth": 6,
-     "form": "304406-",
-     "days": 13,
-     "runs_window": 1,
-     "status": "RUNNER",
-     "pos": 0,
-     "result": "",
-     "last_run": {
-      "date": "2026-12-19",
-      "days": 13,
-      "meeting": "Newcastle",
-      "time": "19:15",
-      "distance": "5f",
-      "race": "Midnite A Next Generation Betting App Handicap",
-      "class": "6",
-      "going": "Standard",
-      "odds": "13/2",
-      "pos": 6,
-      "runners": 13,
-      "result": "6th",
-      "comment": "Chased leaders, pushed along 2f out, no extra final furlong"
-     },
-     "morning_odds": "7/1"
-    },
-    {
      "horse": "Water Of Leith",
      "trainer": "J S Goldie",
      "jockey": "Lauren Young",
      "claim": 3,
-     "odds": "10/1",
-     "dec": 11.0,
+     "odds": "17/2",
+     "dec": 9.5,
      "cloth": 5,
      "form": "650698-",
      "days": 13,
@@ -293,6 +262,37 @@
       "comment": "Went to post early, led, headed over 2f out and beaten"
      },
      "morning_odds": "10/1"
+    },
+    {
+     "horse": "Knicks",
+     "trainer": "M & D Easterby",
+     "jockey": "Finlay Bassett",
+     "claim": 7,
+     "odds": "11/1",
+     "dec": 12.0,
+     "cloth": 6,
+     "form": "304406-",
+     "days": 13,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-19",
+      "days": 13,
+      "meeting": "Newcastle",
+      "time": "19:15",
+      "distance": "5f",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "going": "Standard",
+      "odds": "13/2",
+      "pos": 6,
+      "runners": 13,
+      "result": "6th",
+      "comment": "Chased leaders, pushed along 2f out, no extra final furlong"
+     },
+     "morning_odds": "7/1"
     }
    ]
   }
