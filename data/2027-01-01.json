@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-01",
- "generated": "2027-01-01T07:10:20+00:00",
+ "generated": "2027-01-01T13:01:55+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -45,7 +45,7 @@
    "class": "4",
    "age": "4YO plus",
    "going": "Standard",
-   "runners_total": 9,
+   "runners_total": 8,
    "settled": false,
    "runners": [
     {
@@ -76,7 +76,8 @@
       "runners": 5,
       "result": "4th",
       "comment": "Chased leaders, effort over 1f out, unable to get on terms"
-     }
+     },
+     "morning_odds": "8/1"
     }
    ]
   },
@@ -90,7 +91,7 @@
    "class": "4",
    "age": "3YO to 5YO",
    "going": "Standard",
-   "runners_total": 10,
+   "runners_total": 9,
    "settled": false,
    "runners": [
     {
@@ -121,7 +122,8 @@
       "runners": 6,
       "result": "5th",
       "comment": "In touch with leaders, ridden over 2f out, weakened over 1f out"
-     }
+     },
+     "morning_odds": "25/1"
     }
    ]
   },
@@ -166,7 +168,8 @@
       "runners": 13,
       "result": "4th",
       "comment": "Raced far side in rear, pushed along 2f out, kept on well inside final furlong, nearest finish"
-     }
+     },
+     "morning_odds": "10/1"
     }
    ]
   },
@@ -211,7 +214,8 @@
       "runners": 11,
       "result": "10th",
       "comment": "Midfield, ridden over 2f out, weakened over 1f out"
-     }
+     },
+     "morning_odds": "20/1"
     }
    ]
   },
@@ -256,7 +260,8 @@
       "runners": 13,
       "result": "6th",
       "comment": "Chased leaders, pushed along 2f out, no extra final furlong"
-     }
+     },
+     "morning_odds": "7/1"
     },
     {
      "horse": "Water Of Leith",
@@ -286,7 +291,8 @@
       "runners": 11,
       "result": "8th",
       "comment": "Went to post early, led, headed over 2f out and beaten"
-     }
+     },
+     "morning_odds": "10/1"
     }
    ]
   }
