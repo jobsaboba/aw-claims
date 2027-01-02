@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-02",
- "generated": "2027-01-02T15:31:44+00:00",
+ "generated": "2027-01-02T17:01:41+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 6,
   "meetings": 3,
   "winners": 0,
-  "settled": 4,
+  "settled": 5,
   "doubtful": 0,
   "by_claim": {
    "3": 3,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 4,
+  "settled": 5,
   "wins": 0,
-  "pending": 2,
-  "staked": 4.0,
+  "pending": 1,
+  "staked": 5.0,
   "returned": 0.0,
-  "pnl": -4.0,
+  "pnl": -5.0,
   "roi": -100.0
  },
  "races": [
@@ -230,22 +230,22 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 6,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Carefree Dream",
      "trainer": "J S Moore",
      "jockey": "S C Cronin",
      "claim": 3,
-     "odds": "8/1",
-     "dec": 9.0,
+     "odds": "17/2",
+     "dec": 9.5,
      "cloth": 5,
      "form": "036636",
      "days": 4,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 3,
+     "result": "3rd",
      "last_run": {
       "date": "2026-12-29",
       "days": 4,
