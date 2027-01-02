@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-02",
- "generated": "2027-01-02T13:01:30+00:00",
+ "generated": "2027-01-02T14:01:32+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 6,
   "meetings": 3,
   "winners": 0,
-  "settled": 2,
+  "settled": 3,
   "doubtful": 0,
   "by_claim": {
    "3": 3,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 2,
+  "settled": 3,
   "wins": 0,
-  "pending": 4,
-  "staked": 2.0,
+  "pending": 3,
+  "staked": 3.0,
   "returned": 0.0,
-  "pnl": -2.0,
+  "pnl": -3.0,
   "roi": -100.0
  },
  "races": [
@@ -138,22 +138,22 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 11,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Clearpoint",
      "trainer": "S Hodgson",
      "jockey": "Charlie Tucker",
      "claim": 7,
-     "odds": "20/1",
-     "dec": 21.0,
+     "odds": "50/1",
+     "dec": 51.0,
      "cloth": 6,
      "form": "2/22557-",
      "days": 14,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 8,
+     "result": "8th",
      "last_run": {
       "date": "2026-12-19",
       "days": 14,
