@@ -1,7 +1,7 @@
 {
  "app": "aw-claims",
  "date": "2027-01-02",
- "generated": "2027-01-02T14:01:32+00:00",
+ "generated": "2027-01-02T15:31:44+00:00",
  "source": "Sporting Life racecards via ult_store",
  "frozen": true,
  "rule": {
@@ -17,7 +17,7 @@
   "races": 6,
   "meetings": 3,
   "winners": 0,
-  "settled": 3,
+  "settled": 4,
   "doubtful": 0,
   "by_claim": {
    "3": 3,
@@ -26,12 +26,12 @@
   }
  },
  "ledger": {
-  "settled": 3,
+  "settled": 4,
   "wins": 0,
-  "pending": 3,
-  "staked": 3.0,
+  "pending": 2,
+  "staked": 4.0,
   "returned": 0.0,
-  "pnl": -3.0,
+  "pnl": -4.0,
   "roi": -100.0
  },
  "races": [
@@ -184,22 +184,22 @@
    "age": "4YO plus",
    "going": "Standard",
    "runners_total": 10,
-   "settled": false,
+   "settled": true,
    "runners": [
     {
      "horse": "Parlando",
      "trainer": "Ian Williams",
      "jockey": "Jack Nicholls",
      "claim": 3,
-     "odds": "25/1",
-     "dec": 26.0,
+     "odds": "22/1",
+     "dec": 23.0,
      "cloth": 10,
      "form": "143526-",
      "days": 7,
      "runs_window": 1,
      "status": "RUNNER",
-     "pos": 0,
-     "result": "",
+     "pos": 7,
+     "result": "7th",
      "last_run": {
       "date": "2026-12-26",
       "days": 7,
